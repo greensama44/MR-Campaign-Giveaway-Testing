@@ -97,17 +97,20 @@
   /* wide screens (>1920px): design stays at 1:1 and is centred; blurred backdrops fill the sides */
   .desk .bleed { position: absolute; left: 0; width: 100%; overflow: hidden; display: none; pointer-events: none; }
   .is-wide .desk .bleed { display: block; }
-  .bleed-hero { top: 0; height: calc(1000px * var(--s)); background: #9e0610; }
+  .bleed-hero { top: 0; height: calc(1000px * var(--s)); background: linear-gradient(180deg, #650402 0%, #730301 30%, #8a0502 55%, #9a0303 72%, #b70409 90%, #bc0509 100%); }
   .bleed-details { top: calc(2332px * var(--s)); height: calc(857px * var(--s)); background: #3a0204; }
   .bleed img { position: absolute; left: -80px; top: -80px; width: calc(100% + 160px); height: calc(100% + 160px); object-fit: cover; }
-  .bleed-hero img { filter: blur(48px) saturate(1.05); }
-  .bleed-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(89,0,0,.45), rgba(89,0,0,0) 40%); }
   .bleed-details img { filter: blur(36px); }
   .bleed-details .wash { position: absolute; inset: 0; background: rgba(199,5,0,.72); mix-blend-mode: multiply; }
   .bleed-details .grad { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(64,0,0,.75), rgba(64,0,0,.1) 70%); }
-  .is-wide .desk #d-hero, .is-wide .desk #d-details {
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
-            mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%); }
+  .desk .hero-art { left: 0; top: 0; width: 1920px; height: 1000px; overflow: hidden; }
+  /* long, eased feather on the artwork only (text is unaffected); right edge fades late to keep the plane */
+  .is-wide .desk #d-hero .hero-art {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.25) 6%, rgba(0,0,0,.65) 12%, #000 20%, #000 88%, rgba(0,0,0,.6) 94%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.25) 6%, rgba(0,0,0,.65) 12%, #000 20%, #000 88%, rgba(0,0,0,.6) 94%, transparent 100%); }
+  .is-wide .desk #d-details {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 7%, #000 15%, #000 85%, rgba(0,0,0,.5) 93%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 7%, #000 15%, #000 85%, rgba(0,0,0,.5) 93%, transparent 100%); }
   .is-wide .desk #d-hero, .is-wide .desk #d-details, .is-wide .desk #d-prizes { background: transparent; }
   .desk section { position: relative; width: 1920px; overflow: hidden; background: var(--ink); }
 
@@ -281,11 +284,12 @@
 ========================================================================== -->
 <div class="desk">
   <div class="viewport">
-    <div class="bleed bleed-hero" aria-hidden="true"><img data-asset="dHero1" alt="" /></div>
+    <div class="bleed bleed-hero" aria-hidden="true"></div>
     <div class="bleed bleed-details" aria-hidden="true"><img data-asset="detailsBg" alt="" /><div class="wash"></div><div class="grad"></div></div>
     <div class="stage">
 
       <section id="d-hero" class="hero" aria-label="Win the ultimate basketball getaway">
+        <div class="abs hero-art">
         <div class="abs layer" data-depth="10" style="left:12px; top:-145px; width:1907px; height:1329px;">
           <img class="cover" data-asset="dHero1" alt="" />
         </div>
@@ -296,6 +300,7 @@
           <img data-asset="dHero3" alt="DJ Vasiljevic in a shopping cart, with John Cain Arena, a plane and the Melbourne skyline" style="position:absolute; left:0.01%; top:0.03%; width:99.97%; height:99.97%;" />
         </div>
         <div class="abs vignette"></div>
+        </div>
         <div class="abs hero-content">
           <div class="logos rise" aria-label="Mega Rewards × NBL">
             <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:104px; height:58px; object-fit:cover;" />
