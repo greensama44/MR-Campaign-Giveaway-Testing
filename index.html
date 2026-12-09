@@ -1,667 +1,660 @@
-<!doctype html>
-<html lang="en-AU">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>$500 BCF Voucher Giveaway | Mega Friday | Mega Rewards</title>
-<meta name="description" content="One lucky winner will score a $500 BCF shopping voucher. Free to enter for Australian residents 18+. Entries close 9:00am ACDT Friday 4 December 2026.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Michroma&display=swap" rel="stylesheet">
-
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Win the Ultimate Basketball Getaway | Mega Rewards × NBL</title>
+<meta name="theme-color" content="#0d0405" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
-/* =========================================================
-   DISPLAY FONT — Geom Graphic Bold
-   Used straight away if installed on the computer.
-   For the live site, put the licensed files in /fonts:
-   GeomGraphic-Bold.woff2 / .woff / .otf
-   ("Michroma" is only a stand-in until the font loads.)
-   ========================================================= */
-@font-face{
-  font-family:"Geom Graphic";font-weight:700;font-style:normal;font-display:swap;
-  src:local("Geom Graphic Bold"),local("GeomGraphic-Bold"),local("Geom Graphic"),
-      url("fonts/GeomGraphic-Bold.woff2") format("woff2"),
-      url("fonts/GeomGraphic-Bold.woff") format("woff"),
-      url("fonts/GeomGraphic-Bold.otf") format("opentype");
-}
+  /* Dharma Gothic E is used when installed on the viewer's machine; Big Shoulders Display is the web fallback. */
+  @font-face { font-family: "Dharma Display"; font-style: italic; font-weight: 800; src: local("Dharma Gothic E ExBold Italic"), local("DharmaGothicE-ExBoldItalic"); }
+  @font-face { font-family: "Dharma Display"; font-style: normal; font-weight: 700; src: local("Dharma Gothic E Bold"), local("DharmaGothicE-Bold"); }
 
-/* =========================================================
-   Desktop is built on the 1920px Figma frame.
-   1u = 1 Figma pixel at 1920 wide, and scales down with the screen,
-   so every screen width shows the same composition as the design.
-   ========================================================= */
-:root{
-  --u:min(1px, calc(100vw / 1920));
-  --navy:#0B1B3A; --navy-deep:#000B21; --bg:#F7F8FB; --white:#fff;
-  --body:#3E4C66; --muted:#D5DDEB; --muted-2:#B9C5DA; --sand:#D9CDB8; --amber:#F5B342;
-  --display:"Geom Graphic","Michroma","Arial Black",sans-serif;
-  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--navy);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
-p,h1,h2,h3{margin:0}
-.display{font-family:var(--display);font-weight:700}
-/* a text size: N Figma px, never smaller than a floor */
-.wrap{width:100%;max-width:calc(1920 * var(--u));margin:0 auto;padding-inline:calc(160 * var(--u))}
+  :root {
+    --ink: #0d0405; --red: #e10600; --yellow: #ffd200;
+    --display: "Dharma Display", "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --body: "Montserrat", system-ui, sans-serif;
+    --s: 1; --ease: cubic-bezier(.2,.7,.2,1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: var(--ink); color: #fff; font-family: var(--body); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  img { display: block; }
+  button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+  .abs { position: absolute; }
+  .cover { width: 100%; height: 100%; object-fit: cover; }
 
-/* ---------- Buttons (from the Figma components) ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:999px;text-decoration:none;white-space:nowrap;
-  font-family:var(--sans);line-height:1.2;transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease}
-.btn svg{width:20px;height:20px;flex:none;transition:transform .2s ease}
-.btn:hover{transform:translateY(-2px)}
-.btn:hover svg{transform:translateX(4px)}
-.btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.btn--light,.btn--dark{padding:20px 36px;font-weight:800;font-size:max(13px, calc(15 * var(--u)))}
-.btn--light{background:var(--white);color:var(--navy)}
-.btn--dark{background:var(--navy);color:var(--white)}
-.btn--light:hover,.btn--dark:hover{box-shadow:0 12px 28px rgba(0,0,0,.22)}
-.btn--ghost{padding:18px 32px;border:1.5px solid var(--white);color:var(--white);font-weight:700;font-size:max(14px, calc(16 * var(--u)));line-height:normal}
-.btn--ghost:hover{background:rgba(255,255,255,.1)}
-.btn--primary{padding:20px 48px;background:var(--white);color:#1A0F05;font-weight:800;font-size:max(15px, calc(18 * var(--u)));line-height:normal}
-.btn--primary:hover{box-shadow:0 12px 28px rgba(0,0,0,.3)}
+  /* ---------- shared: pills ---------- */
+  .pill { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; white-space: nowrap; transition: transform .25s var(--ease), box-shadow .25s var(--ease), background-color .25s, color .25s, border-color .25s; }
+  .pill--filled { background: #fff; color: var(--red); font-weight: 700; }
+  .pill--outline { border: 1.5px solid rgba(255,255,255,.6); color: #fff; }
+  @media (hover: hover) {
+    .pill--filled:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(225,6,0,.45); }
+    .pill--outline:hover { background: rgba(255,255,255,.12); border-color: #fff; transform: translateY(-2px); }
+  }
+  .pill:active { transform: scale(.98); }
+  .pill:focus-visible, .card:focus-visible, .m-slide:focus-visible, .modal button:focus-visible, .modal input:focus-visible, .dots button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 
-.tag{display:inline-flex;padding:10px 20px;border-radius:999px;border:1px solid;font-weight:800;font-size:max(12px, calc(14 * var(--u)));line-height:1.2}
-.tag--dark{color:var(--navy);border-color:rgba(11,27,58,.7)}
-.tag--light{color:var(--white);border-color:rgba(255,255,255,.7)}
+  /* ---------- shared: headline + $1,000 box (sizes driven by --u = one Figma pixel) ---------- */
+  .headline { font-family: var(--display); font-style: italic; font-weight: 800; line-height: .787; text-transform: uppercase; }
+  .headline span { display: block; white-space: nowrap; width: max-content; padding-right: .08em; }
+  .headline .grad { background: linear-gradient(90deg, #e60e17, #dd2223); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .prizebox { position: relative; background: var(--red); overflow: hidden; }
+  .prizebox .amount { font-family: var(--display); font-weight: 700; line-height: .85; color: var(--yellow); white-space: nowrap; width: max-content; }
+  .prizebox .divider img { object-fit: fill; }
+  .prizebox .secondary { overflow: hidden; }
+  .prizebox .secondary p { font-family: var(--display); font-weight: 700; line-height: .9; color: #fff; white-space: nowrap; width: max-content; }
 
-/* =========================================================
-   1. HERO — fits one screen, image slideshow behind
-   ========================================================= */
-.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:var(--white);
-  height:min(calc(1120 * var(--u)), 100svh);min-height:600px;display:flex;align-items:center}
-.slide{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.2s ease}
-.slide.is-active{opacity:1}
-.slide picture{display:block;width:100%;height:100%}
-.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 7s ease-out}
-.slide.is-active img{transform:scale(1)}
-/* outlined word, bottom-right like the Figma slides */
-.slide__word{position:absolute;right:calc(-4 * var(--u));bottom:calc(124 * var(--u));
-  font-family:var(--display);font-weight:700;font-size:calc(171 * var(--u));line-height:.9;white-space:nowrap;
-  color:transparent;-webkit-text-stroke:1px var(--white);pointer-events:none;
-  opacity:0;transform:translateY(24px);transition:opacity .9s ease .25s, transform .9s ease .25s}
-.slide.is-active .slide__word{opacity:1;transform:none}
-.hero__overlay{position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(90deg, rgba(0,11,33,.94) 0%, rgba(0,11,33,.72) 36%, rgba(0,11,33,.15) 74%)}
-.hero__wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:calc(141 * var(--u));z-index:1;pointer-events:none}
+  /* ---------- shared: card body (photo card internals at 340×480) ---------- */
+  .cardbody { position: relative; width: 340px; height: 480px; overflow: hidden; }
+  .cardbody .shade { left: 0; top: 280px; width: 340px; height: 200px; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.6)); }
+  .cardbody .label { left: 20px; top: 425px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font-weight: 600; font-size: 14px; white-space: nowrap; transition: background-color .3s, color .3s, border-color .3s; }
+  .cardbody img.photo { transition: transform .8s var(--ease); }
+  .is-active .cardbody .label, .cardbody.is-active .label { background: var(--yellow); color: #3a0003; border-color: var(--yellow); }
 
-.hero__content{display:flex;flex-direction:column;align-items:flex-start;gap:calc(32 * var(--u));max-width:calc(868 * var(--u));
-  margin-top:calc(-44 * var(--u))}
-.hero__logo{width:calc(236 * var(--u));min-width:170px;height:auto}
-.hero h1{font-family:var(--display);font-weight:700;line-height:1.16;white-space:nowrap}
-.hero h1 .l1{display:block;font-size:max(44px, calc(91 * var(--u)))}
-.hero h1 .l2{display:block;font-size:max(22px, calc(45 * var(--u)))}
-.hero__rule{width:calc(784 * var(--u));max-width:100%;height:0;margin:0;border:0;border-top:1px solid #fff}
-.hero__win{display:flex;flex-direction:column;gap:calc(5 * var(--u))}
-.hero__win h2{font-family:var(--display);font-weight:700;font-size:max(20px, calc(31 * var(--u)));line-height:1.16;color:#fff}
-.hero__sub strong{font-weight:700}
-.hero__sub{width:calc(700 * var(--u));min-width:min(100%, 420px);font-size:max(14px, calc(16 * var(--u)));line-height:1.55;color:var(--muted)}
-.hero__dates{font-size:max(13px, calc(15 * var(--u)));line-height:1.65;color:var(--muted-2)}
+  /* ---------- shared: prize columns ---------- */
+  .prize-col { border-top: 1px solid rgba(255,255,255,.15); display: flex; flex-direction: column; position: relative; }
+  .prize-col::before { content: ""; position: absolute; left: 0; top: -1px; height: 2px; width: 0; background: var(--yellow); transition: width .5s var(--ease); }
+  .prize-col.is-active::before { width: 100%; }
+  .prize-col .row { display: flex; align-items: center; font-weight: 600; white-space: nowrap; }
+  .prize-col .num { color: var(--yellow); }
+  .prize-col h3 { font-weight: 600; }
+  .prize-col p { line-height: 1.5; color: rgba(255,255,255,.68); transition: color .3s; }
+  .prize-col.is-active p { color: rgba(255,255,255,.92); }
 
-/* =========================================================
-   2. PRIZE
-   ========================================================= */
-.prize .wrap{display:flex;align-items:center;gap:calc(120 * var(--u));padding-top:calc(100 * var(--u));padding-bottom:calc(160 * var(--u))}
-.collage{position:relative;flex:none;width:calc(860 * var(--u));height:calc(700 * var(--u))}
-.collage figure{position:absolute;margin:0;overflow:hidden;border-radius:calc(14 * var(--u));background:#1B3462}
-.collage img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
-.collage figure:hover img{transform:scale(1.05)}
-.f-1{left:0;top:calc(70 * var(--u));width:calc(420 * var(--u));height:calc(330 * var(--u))}
-.f-2{left:0;top:calc(420 * var(--u));width:calc(420 * var(--u));height:calc(280 * var(--u))}
-.f-3{left:calc(440 * var(--u));top:0;width:calc(420 * var(--u));height:calc(700 * var(--u))}
-.f-2 img{object-position:50% 35%}
+  /* ---------- shared: glass tiles ---------- */
+  .tile { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); display: flex; flex-direction: column; white-space: nowrap; overflow: hidden; transition: transform .35s var(--ease), background-color .35s, border-color .35s; }
+  @media (hover: hover) { .tile:hover { transform: translateY(-6px); background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.4); } }
+  .tile .k { font-weight: 500; color: rgba(255,255,255,.75); }
+  .tile .v { font-weight: 600; }
+  .tile .s { color: rgba(255,255,255,.6); }
 
-.prize__content{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:calc(28 * var(--u))}
-.prize h2{font-size:max(28px, calc(44 * var(--u)));line-height:.95}
-.prize__body{font-size:max(14px, calc(16 * var(--u)));line-height:1.65;color:var(--body)}
-.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:calc(16 * var(--u))}
-.checks li{display:flex;align-items:center;gap:14px;font-weight:600;font-size:max(14px, calc(18 * var(--u)));line-height:1.65}
-.checks svg{width:22px;height:22px;flex:none}
+  /* ---------- shared: motion ---------- */
+  .rise { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+  .is-in .rise { opacity: 1; transform: none; }
+  .is-in .rise:nth-child(2) { transition-delay: .08s } .is-in .rise:nth-child(3) { transition-delay: .16s } .is-in .rise:nth-child(4) { transition-delay: .24s } .is-in .rise:nth-child(5) { transition-delay: .32s }
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .reveal.is-in { opacity: 1; transform: none; }
 
-/* =========================================================
-   3. CAMPAIGN DETAILS
-   ========================================================= */
-.details{background:var(--navy);color:var(--white)}
-.details .wrap{display:flex;flex-direction:column;gap:calc(64 * var(--u));padding-top:calc(140 * var(--u));padding-bottom:calc(140 * var(--u))}
-.details__head{display:flex;flex-direction:column;align-items:flex-start;gap:calc(24 * var(--u))}
-.details h2{font-size:max(32px, calc(74 * var(--u)));line-height:.95;white-space:nowrap}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(24 * var(--u))}
-.card{border:1px solid rgba(255,255,255,.3);padding:calc(36 * var(--u)) calc(32 * var(--u));display:flex;flex-direction:column;align-items:flex-start;gap:calc(16 * var(--u));
-  transition:border-color .25s ease, transform .25s ease}
-.card:hover{border-color:rgba(245,179,66,.75);transform:translateY(-4px)}
-.card svg{width:calc(40 * var(--u));height:calc(40 * var(--u));min-width:28px;min-height:28px;flex:none}
-.card__text{display:contents}
-.card__label{font-weight:800;font-size:max(11px, calc(14 * var(--u)));line-height:1.2;color:var(--muted-2)}
-.card__value{font-size:max(18px, calc(26 * var(--u)));line-height:1}
-.card__sub{font-size:max(12px, calc(15 * var(--u)));line-height:1.65;color:var(--muted)}
+  /* =====================================================================
+     DESKTOP (≥1100px): Figma "Frame 6" at 1920px, scaled to the viewport
+     ===================================================================== */
+  .desk { display: none; }
+  @media (min-width: 1100px) { .desk { display: block; } .mob { display: none; } }
+  .desk .viewport { width: 100%; height: calc(3189px * var(--s)); overflow: hidden; position: relative; }
+  .desk .stage { width: 1920px; position: absolute; top: 0; left: 0; transform: scale(var(--s)); transform-origin: 0 0; }
+  .desk section { position: relative; width: 1920px; overflow: hidden; background: var(--ink); }
 
-.tc-row{border-top:1px solid rgba(255,255,255,.25);padding-top:calc(48 * var(--u))}
-.cta{border:1px solid rgba(255,255,255,.3);border-radius:calc(36 * var(--u));padding:calc(64 * var(--u)) calc(49 * var(--u));
-  display:flex;align-items:center;justify-content:space-between;gap:24px}
-.cta__copy{display:flex;flex-direction:column;gap:10px}
-.cta h2{font-size:max(30px, calc(54 * var(--u)));line-height:1;white-space:nowrap}
-.cta p{font-size:max(14px, calc(19 * var(--u)));line-height:normal;color:var(--sand)}
-.cta__btns{display:flex;gap:16px;align-items:center}
+  #d-hero { height: 1000px; }
+  .desk .layer { will-change: transform; transition: transform .6s var(--ease); }
+  .desk .vignette { left: 0; top: 0; width: 1100px; height: 1000px; background: linear-gradient(90deg, rgba(89,0,0,.55), rgba(89,0,0,0)); }
+  .desk .hero-content { left: 192px; top: calc(50% + .5px); transform: translateY(-50%); display: flex; flex-direction: column; align-items: flex-start; gap: 28px; }
+  .desk .logos { position: relative; width: 231px; height: 58px; }
+  .desk .headlines { display: flex; flex-direction: column; gap: 18px; }
+  .desk .headline { width: 800px; font-size: 108.66px; }
+  .desk .prizebox { width: 504px; height: 143px; border-radius: 13px; }
+  .desk .prizebox .amount { left: 17px; top: 33px; font-size: 90px; letter-spacing: -2.7px; }
+  .desk .prizebox .divider { left: 179px; top: 0; width: 2px; height: 143px; }
+  .desk .prizebox .divider img { width: 2px; height: 143px; }
+  .desk .prizebox .secondary { left: 202px; top: 35px; width: 290px; padding-bottom: 6px; }
+  .desk .prizebox .secondary p { font-size: 40px; }
+  .desk .intro { width: 659px; font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82); }
+  .desk .cta-hero { padding: 20px 36px; font-size: 16px; }
 
-/* =========================================================
-   MOBILE — from the iPhone 16 (393) frame
-   ========================================================= */
-@media (max-width:1023px){
-  :root{--u:1px}
-  .wrap{padding-inline:24px;max-width:560px}
+  #d-prizes { height: 1332px; }
+  .desk .glow { left: 352px; top: 86px; width: 1216px; height: 608px; border-radius: 50%; background: rgba(225,6,0,.18); filter: blur(110px); }
+  .desk .card-wrap { display: flex; align-items: center; justify-content: center; }
+  .desk .card { border-radius: 28px; box-shadow: 0 30px 60px rgba(0,0,0,.5); transform: rotate(var(--r)); transition: transform .45s var(--ease), box-shadow .45s var(--ease); cursor: pointer; }
+  .desk .card:hover, .desk .card.is-active { transform: rotate(0deg) translateY(-18px) scale(1.04); box-shadow: 0 40px 80px rgba(0,0,0,.6), 0 0 0 2px rgba(255,210,0,.6); }
+  .desk .card:hover .label { background: var(--yellow); color: #3a0003; border-color: var(--yellow); }
+  .desk .card:hover img.photo, .desk .card.is-active img.photo { transform: scale(1.06); }
+  .desk .card-wrap:has(.card:hover), .desk .card-wrap:has(.card.is-active) { z-index: 5; }
+  .desk .fan .card-wrap { transition: opacity .9s var(--ease), translate .9s var(--ease); }
+  .desk .fan:not(.is-in) .card-wrap { opacity: 0; translate: 0 60px; }
+  .desk .fan.is-in .card-wrap:nth-child(2) { transition-delay: .1s } .desk .fan.is-in .card-wrap:nth-child(3) { transition-delay: .2s }
+  .desk .section-title { left: 960px; top: 720px; transform: translateX(-50%); font-weight: 500; font-size: 44px; line-height: 1.2; text-align: center; white-space: nowrap; }
+  .desk .details-row { left: 192px; top: 898px; display: flex; gap: 48px; }
+  .desk .prize-col { width: 480px; padding-top: 28px; gap: 14px; white-space: nowrap; }
+  .desk .prize-col .row { gap: 14px; } .desk .prize-col .num { font-size: 16px; } .desk .prize-col h3 { font-size: 24px; } .desk .prize-col p { font-size: 17px; }
+  .desk .cta-prizes { left: calc(50% + .5px); top: 1148px; transform: translateX(-50%); padding: 20px 36px; font-size: 16px; }
+  @media (hover: hover) { .desk .cta-prizes:hover { transform: translateX(-50%) translateY(-2px); } }
 
-  .hero{height:auto;min-height:797px;align-items:flex-start}
-  .hero__overlay{background:linear-gradient(180deg, rgba(11,27,58,.9) 0%, rgba(11,27,58,.72) 33.65%, rgba(11,27,58,.1) 83.65%)}
-  .hero .wrap{padding-top:126px;padding-bottom:240px}
-  .hero__content{gap:17px;max-width:none;margin-top:0}
-  .hero__logo{width:190px;min-width:0}
-  .hero h1 .l1{font-size:50px}
-  .hero h1 .l2{font-size:18.8px}
-  .hero__rule{width:100%}
-  .hero__win{gap:7px}
-  .hero__win h2{font-size:16.8px}
-  .hero__sub strong{font-weight:400}
-  .slide picture img{object-position:50% 0}
-  .hero__sub{width:auto;min-width:0;font-size:14px;line-height:1.6}
-  .hero .btn{width:100%;height:60px;gap:6px;font-size:14px;padding:0 20px}
-  .hero__dates{font-size:12px;line-height:1.6}
-  .slide__word{right:auto;left:50%;bottom:58px;transform:translate(-50%, 24px);font-size:64px}
-  .slide.is-active .slide__word{transform:translate(-50%, 0)}
-  .hero__wave{height:51px}
+  #d-details { height: 857px; }
+  .desk .d-photo { left: -40px; top: -80px; width: 2000px; height: 1000px; filter: blur(18px); object-fit: cover; }
+  .desk .d-wash { left: -98px; top: -17px; width: 2116px; height: 874px; background: rgba(199,5,0,.72); mix-blend-mode: multiply; }
+  .desk .d-grad { left: -98px; top: -17px; width: 2116px; height: 874px; background: linear-gradient(90deg, rgba(64,0,0,.75), rgba(64,0,0,.1) 70%); }
+  .desk .d-content { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 1368px; display: flex; flex-direction: column; align-items: center; gap: 47px; }
+  .desk .d-copy { display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; width: 100%; }
+  .desk .d-copy h2 { font-weight: 600; font-size: 96px; line-height: 1; letter-spacing: -1.92px; }
+  .desk .d-copy p { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,.85); }
+  .desk .tiles { display: flex; gap: 16px; width: 100%; }
+  .desk .tile { width: 330px; padding: 24px 26px; border-radius: 20px; gap: 8px; }
+  .desk .tile .k { font-size: 15px; } .desk .tile .v { font-size: 40px; letter-spacing: -.4px; } .desk .tile .s { font-size: 14px; }
+  .desk .d-ctas { display: flex; gap: 14px; align-items: center; }
+  .desk .d-ctas .pill { padding: 16px 30px; font-weight: 700; font-size: 16px; }
 
-  .prize .wrap{flex-direction:column;align-items:stretch;gap:36px;padding-top:40px;padding-bottom:72px}
-  .collage{width:100%;height:auto;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:175px 175px;gap:10px}
-  .collage figure{position:static;width:auto;height:auto;border-radius:10px}
-  .f-1{grid-column:1;grid-row:1}
-  .f-2{grid-column:1;grid-row:2}
-  .f-3{grid-column:2;grid-row:1 / span 2}
-  .prize__content{gap:20px}
-  .tag{font-size:12px;padding:8px 16px}
-  .prize h2{font-size:28px;line-height:1.05}
-  .prize__body{font-size:15px;line-height:1.6}
-  .checks{gap:12px}
-  .checks li{font-size:15px;line-height:1.4;gap:12px}
-  .checks svg{width:20px;height:20px}
-  .prize .btn{width:100%;height:60px;font-size:14px;padding:0 20px}
+  /* =====================================================================
+     MOBILE / TABLET (<1100px): Figma "Mobile — Landing (390)", fluid
+     ===================================================================== */
+  .mob { position: relative; width: 100%; max-width: 600px; margin: 0 auto; overflow: hidden; }
+  .mob section { position: relative; background: var(--ink); }
 
-  .details .wrap{gap:32px;padding-top:64px;padding-bottom:72px}
-  .details__head{gap:16px}
-  .details h2{font-size:clamp(26px, 8vw, 34px);white-space:normal}
-  .cards{grid-template-columns:1fr;gap:12px}
-  .card{display:grid;grid-template-columns:28px 1fr;column-gap:16px;row-gap:6px;padding:28px 20px}
-  .card svg{width:28px;height:28px;grid-row:1 / span 3}
-  .card__label{font-size:12px;letter-spacing:.08em;grid-column:2}
-  .card__value{font-size:20px;line-height:1.1;grid-column:2}
-  .card__sub{font-size:14px;line-height:1.55;grid-column:2}
-  .tc-row{padding-top:32px}
-  .cta{flex-direction:column;align-items:stretch;border-radius:24px;padding:32px 24px;gap:20px}
-  .cta h2{font-size:clamp(26px, 8vw, 32px)}
-  .cta p{font-size:15px;line-height:1.5}
-  .cta__btns{flex-direction:column-reverse;align-items:stretch;gap:12px}
-  .cta__btns .btn{width:100%;height:60px;padding:0 20px}
-}
+  /* hero: content on top, key visual (one composite image) behind */
+  #m-hero { min-height: 930px; overflow: hidden; }
+  .m-visual { left: 50%; top: -120px; width: 638px; height: 1272px; transform: translateX(-50%); overflow: hidden; pointer-events: none; }
+  .m-visual img { position: absolute; left: -75.59%; top: .03%; width: 175.55%; height: 99.96%; max-width: none; }
+  .m-content { position: relative; z-index: 1; padding: 49px 20px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; container-type: inline-size; }
+  .m-content > * { --u: calc(100cqw / 350); } /* 1 Figma px at 390 wide */
+  .m-logos { position: relative; width: 166.32px; height: 41.76px; }
+  .m-content .headline { font-size: calc(var(--u) * 50); }
+  .m-content .prizebox { width: 100%; height: calc(var(--u) * 99.306); border-radius: calc(var(--u) * 9.028); }
+  .m-content .prizebox .amount { left: calc(var(--u) * 11.81); top: calc(var(--u) * 22.92); font-size: calc(var(--u) * 62.5); letter-spacing: calc(var(--u) * -1.875); }
+  .m-content .prizebox .divider { left: calc(var(--u) * 124.3); top: 0; width: calc(var(--u) * 1.39); height: 100%; }
+  .m-content .prizebox .divider img { width: 100%; height: 100%; }
+  .m-content .prizebox .secondary { left: calc(var(--u) * 140.28); top: calc(var(--u) * 24.31); width: calc(var(--u) * 201.389); padding-bottom: calc(var(--u) * 4); }
+  .m-content .prizebox .secondary p { font-size: calc(var(--u) * 27.778); }
+  .m-intro { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.82); }
+  .m-cta { width: 100%; padding: 18px 28px; font-size: 14px; }
 
-/* =========================================================
-   ENTRY POPUP (Figma: "popup-entry form" + "Entry popup - mobile")
-   ========================================================= */
-html.modal-open{overflow:hidden}
-.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;
-  background:rgba(4,9,20,.8);
-  opacity:0;visibility:hidden;transition:opacity .3s ease, visibility 0s linear .3s}
-.modal.is-open{opacity:1;visibility:visible;transition:opacity .3s ease, visibility 0s}
-.popup{position:relative;display:grid;grid-template-columns:440px minmax(0,1fr);width:min(1040px, 100%);height:min(832px, calc(100dvh - 48px));
-  background:#15100B;border:1px solid rgba(245,199,107,.22);border-radius:28px;overflow:hidden;
-  box-shadow:0 30px 80px rgba(0,0,0,.45);transform:translateY(24px) scale(.98);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.modal.is-open .popup{transform:none}
-.popup__media{position:relative;overflow:hidden}
-.popup__media img{width:100%;height:100%;object-fit:cover}
-.chip{position:absolute;left:36px;bottom:36px;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:39px;
-  background:rgba(11,27,58,.62);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:13px;white-space:nowrap;
-  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:#F5B342;flex:none}
-.chip b{font-weight:600}
+  /* prizes */
+  #m-prizes { padding: 40px 0 56px; display: flex; flex-direction: column; align-items: center; gap: 28px; overflow: hidden; }
+  .m-glow { left: -15px; top: 40px; width: 420px; height: 320px; border-radius: 50%; background: rgba(225,6,0,.2); filter: blur(45px); pointer-events: none; }
+  .m-track { position: relative; width: 100%; height: 400px; display: flex; gap: 14px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; padding: 10px calc(50% - 129px) 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .m-track::-webkit-scrollbar { display: none; }
+  .m-slide { flex: 0 0 258px; height: 364.235px; margin-top: 16px; border-radius: 21.247px; overflow: hidden; box-shadow: 0 22.765px 45.529px rgba(0,0,0,.5); scroll-snap-align: center; opacity: .6; transition: opacity .35s var(--ease), margin-top .35s var(--ease); cursor: pointer; }
+  .m-slide.is-current { opacity: 1; margin-top: 0; }
+  .m-slide .cardbody { transform: scale(.758824); transform-origin: 0 0; }
+  .dots { display: flex; gap: 8px; align-items: center; }
+  .dots button { width: 8px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.3); transition: width .3s var(--ease), background-color .3s; }
+  .dots button[aria-current="true"] { width: 22px; background: var(--yellow); }
+  .m-title { font-weight: 500; font-size: 28px; line-height: 1.2; text-align: center; padding: 0 20px; max-width: 390px; }
+  .m-list { width: 100%; padding: 0 20px; display: flex; flex-direction: column; gap: 24px; }
+  .mob .prize-col { padding-top: 22px; gap: 10px; }
+  .mob .prize-col .row { gap: 12px; } .mob .prize-col .num { font-size: 14px; } .mob .prize-col h3 { font-size: 20px; } .mob .prize-col p { font-size: 13px; }
+  .m-ctawrap { width: 100%; padding: 0 20px; }
 
-.popup__panel{position:relative;background:#F7F8FB;overflow-y:auto;overscroll-behavior:contain;padding:36px 44px 40px;display:flex;flex-direction:column}
-.popup__close{align-self:flex-end;flex:none;width:44px;height:44px;border-radius:22px;border:0;background:#fff;display:grid;place-items:center;cursor:pointer;
-  box-shadow:0 2px 10px rgba(11,27,58,.08);transition:transform .2s ease}
-.popup__close:hover{transform:rotate(90deg)}
-.popup__close:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-.popup__close svg{width:16px;height:16px}
-.popup__body{margin-block:auto;display:flex;flex-direction:column;gap:18px;padding-top:18px}
+  /* details */
+  #m-details { padding: 64px 20px; display: flex; flex-direction: column; align-items: center; gap: 28px; overflow: hidden; text-align: center; }
+  .m-d-photo { left: calc(50% - 615px); top: -60px; width: 1100px; height: 1000px; filter: blur(9px); object-fit: cover; }
+  .m-d-wash { inset: -20px; background: rgba(199,5,0,.72); mix-blend-mode: multiply; }
+  .m-d-grad { inset: -20px; background: linear-gradient(180deg, rgba(64,0,0,.6), rgba(64,0,0,.2)); }
+  #m-details > :not(.abs) { position: relative; }
+  #m-details h2 { font-weight: 600; font-size: 48px; line-height: 1; letter-spacing: -1px; max-width: 350px; }
+  #m-details .lead { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.85); max-width: 400px; }
+  .m-tiles { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; container-type: inline-size; }
+  .mob .tile { padding: 16px; border-radius: 16px; gap: 6px; }
+  .mob .tile .k { font-size: 12px; } .mob .tile .s { font-size: 12px; }
+  .mob .tile .v { font-size: min(28px, calc(24 * 100cqw / 350)); letter-spacing: -.3px; }
+  .m-ctas { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+  .m-ctas .pill { width: 100%; padding: 18px 28px; }
+  .m-ctas .pill--filled { font-size: 14px; } .m-ctas .pill--outline { font-size: 16px; font-weight: 600; }
 
-.popup__title{display:flex;flex-direction:column;gap:8px;color:var(--navy)}
-.popup__title h2{font-family:var(--display);font-weight:700;font-size:36px;line-height:1;letter-spacing:-.03em;text-transform:uppercase}
-.popup__title p{font-size:16px;line-height:1.5}
+  /* tablets: keep the phone design in a centred column, with a soft full-bleed backdrop */
+  .backdrop { display: none; }
+  @media (min-width: 601px) and (max-width: 1099px) {
+    .backdrop { display: block; position: fixed; inset: -60px; z-index: -1; background: radial-gradient(ellipse at 50% 0%, rgba(225,6,0,.35), transparent 60%), var(--ink); }
+    .mob { box-shadow: 0 0 120px rgba(0,0,0,.6); }
+  }
 
-.form{display:flex;flex-direction:column;gap:17px}
-.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 18px}
-.field{display:flex;flex-direction:column;gap:2px;min-width:0}
-.field label,.offer-label{font-weight:500;font-size:12px;color:var(--navy)}
-.field input,.field select{appearance:none;-webkit-appearance:none;width:100%;height:52px;padding:0;border:0;border-bottom:1px solid var(--navy);border-radius:0;
-  background:transparent;color:var(--navy);font:500 16px/1.2 var(--sans);transition:border-color .2s ease, box-shadow .2s ease}
-.field select{cursor:pointer;padding-right:24px;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%230B1B3A' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 4px center}
-.field select:invalid{color:#7B869B}
-.field input:focus,.field select:focus{outline:none;border-bottom-color:var(--navy);box-shadow:0 2px 0 0 var(--navy)}
-.field input::placeholder{color:#9AA4B6}
-.err{min-height:0;font-size:11px;line-height:1.3;color:#B42318}
-.err:empty{display:none}
-.is-invalid input,.is-invalid select{border-bottom-color:#B42318;box-shadow:0 1px 0 0 #B42318}
+  /* ============================ MODALS ============================ */
+  .modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; background: rgba(8,2,3,.72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
+  .modal.is-open { opacity: 1; visibility: visible; }
+  .panel { width: min(560px, 100%); max-height: calc(100dvh - 48px); overflow: auto; background: #170708; border: 1px solid rgba(255,255,255,.12); border-radius: 28px; padding: 40px; position: relative; transform: translateY(24px) scale(.98); transition: transform .35s var(--ease); box-shadow: 0 40px 100px rgba(0,0,0,.6); }
+  .modal.is-open .panel { transform: none; }
+  .panel .close { position: absolute; right: 20px; top: 20px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.08); transition: background-color .2s; }
+  .panel .close:hover { background: rgba(255,255,255,.18); }
+  .eyebrow { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 600; color: var(--yellow); letter-spacing: .06em; text-transform: uppercase; }
+  .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); }
+  .panel h3 { font-family: var(--display); font-style: italic; font-weight: 800; font-size: 56px; line-height: .9; text-transform: uppercase; margin: 14px 0 8px; }
+  .panel .lead { color: rgba(255,255,255,.72); font-size: 15px; line-height: 1.5; }
+  .countdown { display: flex; gap: 10px; margin: 22px 0 26px; }
+  .countdown div { flex: 1; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 10px 0; text-align: center; }
+  .countdown b { display: block; font-size: 26px; font-weight: 600; }
+  .countdown span { font-size: 11px; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .08em; }
+  form { display: grid; gap: 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  label.f { display: grid; gap: 6px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,.75); }
+  label.f input { width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05); color: #fff; font: 500 16px var(--body); transition: border-color .2s, background-color .2s; }
+  label.f input:focus { outline: none; border-color: var(--yellow); background: rgba(255,255,255,.08); }
+  label.f.err input { border-color: #ff5a4f; }
+  label.f small { color: #ff8a80; font-size: 12px; display: none; }
+  label.f.err small { display: block; }
+  .check { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.45; color: rgba(255,255,255,.75); }
+  .check input { margin-top: 2px; width: 18px; height: 18px; accent-color: var(--red); flex: none; }
+  .check a { color: #fff; }
+  .check.err { color: #ff8a80; }
+  .submit { margin-top: 6px; padding: 18px 30px; font-size: 16px; width: 100%; }
+  .submit[disabled] { opacity: .7; pointer-events: none; }
+  .success { text-align: center; display: none; }
+  .success .tick { width: 72px; height: 72px; border-radius: 50%; background: var(--red); display: grid; place-items: center; margin: 6px auto 18px; box-shadow: 0 0 0 10px rgba(225,6,0,.18); }
+  .is-done form, .is-done .countdown { display: none; }
+  .is-done .success { display: block; }
+  .tcs { font-size: 14px; line-height: 1.6; color: rgba(255,255,255,.75); display: grid; gap: 12px; margin-top: 18px; }
+  .tcs strong { color: #fff; }
+  .demo-note { margin-top: 18px; font-size: 12px; color: rgba(255,255,255,.45); text-align: center; }
+  @media (max-width: 480px) {
+    .modal { padding: 0; place-items: end center; }
+    .panel { border-radius: 24px 24px 0 0; padding: 28px 20px calc(24px + env(safe-area-inset-bottom)); max-height: 92dvh; transform: translateY(40px); }
+    .panel h3 { font-size: 44px; }
+    .two { grid-template-columns: 1fr; }
+    .countdown b { font-size: 22px; }
+  }
 
-.offers{display:flex;flex-direction:column;gap:12px;border:0;margin:0;padding:0;min-width:0}
-.offers legend{padding:0;margin-bottom:12px}
-.offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 18px}
-.offer{position:relative;display:flex;align-items:center;min-height:46px;padding:10px;border:.6px solid var(--navy);cursor:pointer;
-  font-weight:500;font-size:12px;color:var(--navy);transition:background-color .2s ease, color .2s ease;user-select:none}
-.offer input{position:absolute;opacity:0;pointer-events:none}
-.offer:hover{background:rgba(11,27,58,.06)}
-.offer:has(input:checked){background:var(--navy);color:#F7F8FB}
-.offer:has(input:focus-visible){outline:2px solid var(--amber);outline-offset:2px}
-.offer.is-on{background:var(--navy);color:#F7F8FB}
-
-.consent{display:flex;gap:8px;align-items:flex-start;font-size:11px;line-height:1.4;color:var(--navy);cursor:pointer}
-.consent input{appearance:none;-webkit-appearance:none;flex:none;width:16px;height:16px;margin:0;border:1px solid var(--navy);background:#fff;cursor:pointer;display:grid;place-items:center}
-.consent input:checked{background:var(--navy)}
-.consent input:checked::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:translateY(-1px) rotate(-45deg)}
-.consent input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
-.consent a{font-weight:700;color:inherit}
-
-.submit{width:100%;border:0;background:var(--navy);color:#fff;padding:16px 39px;font:700 16px/1.772 var(--sans);text-transform:uppercase;cursor:pointer;
-  display:flex;align-items:center;justify-content:center;gap:10px;transition:background-color .2s ease}
-.submit:hover{background:#13285A}
-.submit:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.submit[aria-busy="true"]{opacity:.7;cursor:progress}
-
-/* success state */
-.success{display:none;flex-direction:column;gap:20px;color:var(--navy)}
-.popup.is-done .form,.popup.is-done .popup__title{display:none}
-.popup.is-done .success{display:flex}
-.success h2{font-family:var(--display);font-weight:700;font-size:36px;line-height:1;text-transform:uppercase}
-.success p{font-size:16px;line-height:1.6;color:var(--body)}
-.success ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;counter-reset:s}
-.success li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;font-size:14px;line-height:1.55;color:var(--body);counter-increment:s}
-.success li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
-.success li strong{color:var(--navy)}
-.success__btns{display:flex;flex-direction:column;gap:10px}
-.success__btns a{text-align:center}
-.success .submit{text-decoration:none}
-.btn-line{display:block;padding:15px;border:1.5px solid var(--navy);color:var(--navy);font-weight:700;font-size:14px;text-decoration:none;text-transform:uppercase}
-
-/* shorter laptop screens: tighten so the whole form fits without scrolling */
-@media (min-width:1024px) and (max-height:860px){
-  .popup__panel{padding:24px 40px 28px}
-  .popup__body{gap:14px;padding-top:6px}
-  .popup__title h2{font-size:32px}
-  .form{gap:14px}
-  .fields{row-gap:10px}
-  .field input,.field select{height:42px}
-  .offer{min-height:40px}
-}
-
-/* tablet + phone: stacked card from the mobile design */
-@media (max-width:1023px){
-  .modal{place-items:start center;overflow-y:auto;padding:16px 12px}
-  .popup{grid-template-columns:1fr;width:min(560px, 100%);height:auto;border-radius:24px;background:#000;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-  .popup__media{height:232px}
-  .popup__media img{object-position:50% 30%}
-  .popup__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,13,13,0) 30%, rgba(10,13,13,.88) 100%)}
-  .chip{left:50%;bottom:16px;transform:translateX(-50%);z-index:1;font-size:12.3px;gap:9px;padding:9px 15px}
-  .popup__panel{overflow:visible;padding:22px 20px 24px}
-  /* close stays reachable while the card scrolls */
-  .popup__close{position:fixed;top:28px;right:max(24px, calc(50% - 268px));z-index:3;width:40px;height:40px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-  .popup__body{padding-top:0;gap:34px;margin:0}
-  .popup__title{padding-inline:12px;gap:5px}
-  .popup__title h2{font-size:28px}
-  .popup__title p{font-size:12px}
-  .form{gap:30px}
-  .fields{grid-template-columns:1fr;gap:17px}
-  .offers legend{margin-bottom:17px;max-width:260px}
-  .offer-grid{grid-template-columns:1fr;gap:10px}
-  .offer{min-height:48px}
-  .submit{padding-block:12px}
-  .success h2{font-size:28px}
-}
-@media (min-width:600px) and (max-width:1023px){
-  .fields,.offer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .modal{padding:40px 24px}
-}
-@media (prefers-reduced-motion:reduce){ .popup{transform:none !important} }
-
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{transition-duration:.01ms !important}
-  .slide img{transform:none !important}
-}
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
+    .rise, .reveal, .desk .fan .card-wrap { opacity: 1 !important; transform: none !important; translate: none !important; }
+  }
 </style>
 </head>
 <body>
-<main>
+<div class="backdrop" aria-hidden="true"></div>
 
-  <!-- ================= 1. HERO / SLIDESHOW ================= -->
-  <section class="hero" id="hero" aria-label="Mega Friday $500 BCF Voucher Giveaway">
-    <div class="slide is-active">
-      <picture><source media="(max-width:1023px)" srcset="assets/slide-camping-mobile.jpg"><img src="assets/slide-camping.jpg" alt="" fetchpriority="high"></picture>
-      <p class="slide__word" aria-hidden="true">CAMPING</p>
-    </div>
-    <div class="slide">
-      <img src="assets/slide-boating.jpg" alt="">
-      <p class="slide__word" aria-hidden="true">BOATING</p>
-    </div>
-    <div class="slide">
-      <img src="assets/slide-fishing.jpg" alt="">
-      <p class="slide__word" aria-hidden="true">FISHING</p>
-    </div>
-    <div class="hero__overlay"></div>
+<!-- =========================================================================
+     DESKTOP — Figma "Frame 6"
+========================================================================== -->
+<div class="desk">
+  <div class="viewport">
+    <div class="stage">
 
-    <div class="wrap">
-      <div class="hero__content">
-        <img class="hero__logo" src="assets/mega-friday-logo.png" width="236" height="31" alt="Mega Friday">
-        <h1><span class="l1">GEAR UP</span><span class="l2">FOR YOUR NEXT ADVENTURE</span></h1>
-        <hr class="hero__rule">
-        <div class="hero__win">
-          <h2>WIN A $500 BCF VOUCHER!</h2>
-          <p class="hero__sub">One lucky winner will score a <strong>$500 BCF shopping voucher</strong>. Whether it's boating, camping or fishing, your next adventure starts here.</p>
+      <section id="d-hero" class="hero" aria-label="Win the ultimate basketball getaway">
+        <div class="abs layer" data-depth="10" style="left:12px; top:-145px; width:1907px; height:1329px;">
+          <img class="cover" data-asset="dHero1" alt="" />
         </div>
-        <a class="btn btn--light" href="https://go.megarewards.au/bcf-voucher-giveaway">FREE TO ENTER - SUBSCRIBE NOW
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="hero__dates">Closes 9:00am ACDT Fri 4 Dec 2026</p>
-      </div>
-    </div>
-
-    <svg class="hero__wave" viewBox="0 40 1920 141" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 120 C 350 30, 700 40, 1010 100 S 1630 190, 1920 40 L1920 181 L0 181 Z" fill="#F7F8FB"/>
-    </svg>
-  </section>
-
-  <!-- ================= 2. PRIZE ================= -->
-  <section class="prize" id="prize" aria-labelledby="prize-title">
-    <div class="wrap">
-      <div class="collage">
-        <figure class="f-1"><img src="assets/prize-camping.jpg" alt="Aerial view of coastal campsites beside a turquoise reef" loading="lazy"></figure>
-        <figure class="f-2"><img src="assets/prize-fishing.jpg" alt="Anglers holding a marlin in shallow water" loading="lazy"></figure>
-        <figure class="f-3"><img src="assets/prize-sailing.jpg" alt="Sailing out onto the open ocean" loading="lazy"></figure>
-      </div>
-
-      <div class="prize__content">
-        <span class="tag tag--dark">THE PRIZE</span>
-        <h2 class="display" id="prize-title">WIN A $500 BCF<br>SHOPPING VOUCHER</h2>
-        <p class="prize__body">One (1) winner will receive a Boating Camping and Fishing shopping voucher valued at $500 AUD. Stock up on everything you need for your next trip on the water, at the campsite or down by the river.</p>
-        <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#0B1B3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>1 winner · $500 AUD total prize value</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#0B1B3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Free to enter for Australian residents 18+</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#0B1B3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Earn up to 4 entries per person</li>
-        </ul>
-        <a class="btn btn--dark" href="https://go.megarewards.au/bcf-voucher-giveaway">FREE TO ENTER - SUBSCRIBE NOW
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 3. CAMPAIGN DETAILS ================= -->
-  <section class="details" id="details" aria-labelledby="details-title">
-    <div class="wrap">
-      <div class="details__head">
-        <span class="tag tag--light">THE INFORMATION</span>
-        <h2 class="display" id="details-title">CAMPAIGN DETAILS</h2>
-      </div>
-
-      <div class="cards">
-        <article class="card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#F5B342" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/></svg>
-          <div class="card__text">
-            <h3 class="card__label">TOTAL PRIZE VALUE</h3>
-            <p class="card__value display">$500 AUD</p>
-            <p class="card__sub">One (1) winner</p>
+        <div class="abs layer" data-depth="20" style="left:-7px; top:-109px; width:2088px; height:1322px; overflow:hidden;">
+          <img data-asset="dHero2" alt="" style="position:absolute; left:-0.02%; top:0; width:100%; height:100%;" />
+        </div>
+        <div class="abs layer" data-depth="32" style="left:-325px; top:-226px; width:2339px; height:1395px; overflow:hidden;">
+          <img data-asset="dHero3" alt="DJ Vasiljevic in a shopping cart, with John Cain Arena, a plane and the Melbourne skyline" style="position:absolute; left:0.01%; top:0.03%; width:99.97%; height:99.97%;" />
+        </div>
+        <div class="abs vignette"></div>
+        <div class="abs hero-content">
+          <div class="logos rise" aria-label="Mega Rewards × NBL">
+            <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:104px; height:58px; object-fit:cover;" />
+            <img class="abs" data-asset="dLogoX" alt="" style="left:113px; top:24px; width:10px; height:10px;" />
+            <img class="abs" data-asset="dLogoNbl" alt="NBL" style="left:132px; top:0; width:99px; height:58px;" />
           </div>
-        </article>
-        <article class="card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#F5B342" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <div class="card__text">
-            <h3 class="card__label">ENTRIES CLOSE</h3>
-            <p class="card__value display"><time datetime="2026-12-04T09:00+10:30">FRI 4 DEC 2026</time></p>
-            <p class="card__sub">9:00am ACDT</p>
+          <div class="headlines rise">
+            <h1 class="headline"><span>Win the ultimate</span><span class="grad">Basketball getaway</span></h1>
+            <div class="prizebox">
+              <p class="abs amount">$1,000</p>
+              <div class="abs divider"><img data-asset="dDivider" alt="" /></div>
+              <div class="abs secondary"><p>SHOPPING SPREE +<br />Exclusive NBL experience</p></div>
+            </div>
           </div>
-        </article>
-        <article class="card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#F5B342" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>
-          <div class="card__text">
-            <h3 class="card__label">DRAW DATE &amp; TIME</h3>
-            <p class="card__value display"><time datetime="2026-12-04T10:00+10:30">FRI 4 DEC 2026</time></p>
-            <p class="card__sub">10:00am ACDT</p>
-          </div>
-        </article>
-        <article class="card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#F5B342" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <div class="card__text">
-            <h3 class="card__label">DRAW LOCATION</h3>
-            <p class="card__value display">RANDOMDRAWS</p>
-            <p class="card__sub">Randomdraws.com Pty Ltd<br>3/55 Gawler Place, Adelaide SA 5000</p>
-          </div>
-        </article>
-      </div>
+          <p class="intro rise">Shop Foot Locker Chadstone with NBL star DJ Vasiljevic, catch the Phoenix live at John Cain Arena and fly to Melbourne for a weekend for two.</p>
+          <div class="rise"><button class="pill pill--filled cta-hero" data-open="entry">Free to Enter Subscribe Now</button></div>
+        </div>
+      </section>
 
-      <div class="tc-row">
-        <div class="cta">
-          <div class="cta__copy">
-            <h2 class="display">READY TO WIN?</h2>
-            <p>Join Mega Rewards free and enter in under a minute.</p>
+      <section id="d-prizes" aria-label="Prizes">
+        <div class="abs glow" aria-hidden="true"></div>
+        <div class="fan" id="d-fan">
+          <div class="abs card-wrap" style="left:439.83px; top:150px; width:388.311px; height:512.91px;">
+            <div class="card cardbody" style="--r:6deg; background:#292121;" tabindex="0" role="button" data-prize="1" aria-label="The shopping experience">
+              <div class="abs" style="left:calc(50% - .03px); top:calc(50% - 5.05px); width:367.776px; height:490.245px; transform:translate(-50%,-50%) rotate(-0.92deg);">
+                <img class="cover photo" data-asset="cardShop" alt="Foot Locker Chadstone store interior" />
+              </div>
+              <div class="abs shade"></div><div class="abs label">$1,000 at Foot Locker</div>
+            </div>
           </div>
-          <div class="cta__btns">
-            <!-- TODO: replace # with the live Terms & Conditions URL -->
-            <a class="btn btn--ghost" href="#">Terms &amp; Conditions</a>
-            <a class="btn btn--primary" href="https://go.megarewards.au/bcf-voucher-giveaway">ENTER FREE NOW</a>
+          <div class="abs card-wrap" style="left:1056.52px; top:150px; width:372.655px; height:502.548px;">
+            <div class="card cardbody" style="--r:4deg;" tabindex="0" role="button" data-prize="3" aria-label="The Melbourne getaway">
+              <img class="abs cover photo" data-asset="cardMelb" alt="Melbourne skyline at sunset over the Yarra River" style="inset:0;" />
+              <div class="abs shade"></div><div class="abs label">Melbourne for two</div>
+            </div>
+          </div>
+          <div class="abs card-wrap" style="left:790px; top:82.21px; width:364.655px; height:497.136px;">
+            <div class="card cardbody" style="--r:-3deg;" tabindex="0" role="button" data-prize="2" aria-label="Live NBL action">
+              <img class="abs cover" data-asset="cardArenaFill" alt="" style="inset:0;" />
+              <div class="abs" style="left:calc(50% - .33px); top:calc(50% + 1.38px); width:794.099px; height:495.738px; transform:translate(-50%,-50%) rotate(-0.18deg); overflow:hidden;">
+                <img class="photo" data-asset="cardArena" alt="John Cain Arena on game night" style="position:absolute; left:-10.98%; top:0; width:110.98%; height:100%; max-width:none;" />
+              </div>
+              <div class="abs shade"></div><div class="abs label">Live at John Cain Arena</div>
+            </div>
           </div>
         </div>
+        <h2 class="abs section-title">Three experiences.<br />One unforgettable weekend.</h2>
+        <div class="abs details-row">
+          <div class="prize-col" data-prize="1"><div class="row"><span class="num">01</span><h3>The shopping experience</h3></div><p>$1,000 to spend at Foot Locker Chadstone</p><p>Exclusive 2-hour shop with DJ Vasiljevic</p><p>Photo, video &amp; autograph moments</p></div>
+          <div class="prize-col" data-prize="2"><div class="row"><span class="num">02</span><h3>Live NBL action</h3></div><p>2 tickets: SE Melbourne Phoenix vs NZ Breakers</p><p>Sunday 10 January 2027</p><p>John Cain Arena, Melbourne</p></div>
+          <div class="prize-col" data-prize="3"><div class="row"><span class="num">03</span><h3>The Melbourne getaway</h3></div><p>Return domestic flights (where required)</p><p>1 night's accommodation</p><p>For the winner + one guest</p></div>
+        </div>
+        <button class="abs pill pill--filled cta-prizes" data-open="entry">Free to Enter Subscribe Now</button>
+      </section>
+
+      <section id="d-details" aria-label="Key dates and details">
+        <img class="abs d-photo" data-asset="detailsBg" alt="" />
+        <div class="abs d-wash"></div><div class="abs d-grad"></div>
+        <div class="abs d-content">
+          <div class="d-copy reveal"><h2>Don't miss the draw.</h2><p>Entry is free for Mega Rewards subscribers. Here's everything you need to know before entries close.</p></div>
+          <div class="tiles reveal">
+            <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">TBC</span></div>
+            <div class="tile"><span class="k">Entries close</span><span class="v">3 Jan 2027</span><span class="s">Time TBC</span></div>
+            <div class="tile"><span class="k">Winner drawn</span><span class="v">4 Jan 2027</span><span class="s">Time TBC</span></div>
+            <div class="tile"><span class="k">Draw location</span><span class="v">TBC</span><span class="s">To be confirmed</span></div>
+          </div>
+          <div class="d-ctas reveal">
+            <button class="pill pill--filled" data-open="entry">Free to Enter Subscribe Now</button>
+            <button class="pill pill--outline" data-open="tcs">Read terms &amp; conditions</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================================
+     MOBILE / TABLET — Figma "Mobile — Landing (390)"
+========================================================================== -->
+<main class="mob">
+
+  <section id="m-hero" class="hero" aria-label="Win the ultimate basketball getaway">
+    <div class="abs m-visual"><img data-asset="mHero" alt="DJ Vasiljevic in a shopping cart, with John Cain Arena, a plane and the Melbourne skyline" /></div>
+    <div class="m-content">
+      <div class="m-logos rise" aria-label="Mega Rewards × NBL">
+        <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:74.88px; height:41.76px; object-fit:cover;" />
+        <img class="abs" data-asset="mLogoX" alt="" style="left:81.36px; top:17.28px; width:7.2px; height:7.2px;" />
+        <img class="abs" data-asset="mLogoNbl" alt="NBL" style="left:95.04px; top:0; width:71.28px; height:41.76px;" />
       </div>
+      <h1 class="headline rise"><span>Win the ultimate</span><span class="grad">Basketball getaway</span></h1>
+      <div class="prizebox rise">
+        <p class="abs amount">$1,000</p>
+        <div class="abs divider"><img data-asset="mDivider" alt="" /></div>
+        <div class="abs secondary"><p>SHOPPING SPREE +<br />Exclusive NBL experience</p></div>
+      </div>
+      <p class="m-intro rise">Shop Foot Locker Chadstone with NBL star DJ Vasiljevic, catch the Phoenix live at John Cain Arena and fly to Melbourne for a weekend for two.</p>
+      <button class="pill pill--filled m-cta rise" data-open="entry">Free to Enter Subscribe Now</button>
+    </div>
+  </section>
+
+  <section id="m-prizes" aria-label="Prizes">
+    <div class="abs m-glow" aria-hidden="true"></div>
+    <div class="m-track" id="m-track" role="region" aria-roledescription="carousel" aria-label="Prize experiences">
+      <div class="m-slide" data-prize="1" tabindex="0" role="group" aria-label="1 of 3: The shopping experience">
+        <div class="cardbody" style="background:#292121;">
+          <div class="abs" style="left:calc(50% - .03px); top:calc(50% - 5.05px); width:367.776px; height:490.245px; transform:translate(-50%,-50%) rotate(-0.92deg);"><img class="cover photo" data-asset="cardShop" alt="Foot Locker Chadstone store interior" /></div>
+          <div class="abs shade"></div><div class="abs label">$1,000 at Foot Locker</div>
+        </div>
+      </div>
+      <div class="m-slide" data-prize="2" tabindex="0" role="group" aria-label="2 of 3: Live NBL action">
+        <div class="cardbody">
+          <img class="abs cover" data-asset="cardArenaFill" alt="" style="inset:0;" />
+          <div class="abs" style="left:calc(50% - .33px); top:calc(50% + 1.38px); width:794.099px; height:495.738px; transform:translate(-50%,-50%) rotate(0.18deg); overflow:hidden;"><img class="photo" data-asset="cardArena" alt="John Cain Arena on game night" style="position:absolute; left:-10.98%; top:0; width:110.98%; height:100%; max-width:none;" /></div>
+          <div class="abs shade"></div><div class="abs label">Live at John Cain Arena</div>
+        </div>
+      </div>
+      <div class="m-slide" data-prize="3" tabindex="0" role="group" aria-label="3 of 3: The Melbourne getaway">
+        <div class="cardbody">
+          <img class="abs cover photo" data-asset="cardMelb" alt="Melbourne skyline at sunset over the Yarra River" style="inset:0;" />
+          <div class="abs shade"></div><div class="abs label">Melbourne for two</div>
+        </div>
+      </div>
+    </div>
+    <div class="dots" id="m-dots" role="tablist" aria-label="Choose a prize">
+      <button role="tab" aria-label="Show the shopping experience" data-go="0"></button>
+      <button role="tab" aria-label="Show live NBL action" data-go="1"></button>
+      <button role="tab" aria-label="Show the Melbourne getaway" data-go="2"></button>
+    </div>
+    <h2 class="m-title">Three experiences.<br />One unforgettable weekend.</h2>
+    <div class="m-list">
+      <div class="prize-col" data-prize="1"><div class="row"><span class="num">01</span><h3>The shopping experience</h3></div><p>$1,000 to spend at Foot Locker Chadstone</p><p>Exclusive 2-hour shop with DJ Vasiljevic</p><p>Photo, video &amp; autograph moments</p></div>
+      <div class="prize-col" data-prize="2"><div class="row"><span class="num">02</span><h3>Live NBL action</h3></div><p>2 tickets: SE Melbourne Phoenix vs NZ Breakers</p><p>Sunday 10 January 2027</p><p>John Cain Arena, Melbourne</p></div>
+      <div class="prize-col" data-prize="3"><div class="row"><span class="num">03</span><h3>The Melbourne getaway</h3></div><p>Return domestic flights (where required)</p><p>1 night's accommodation</p><p>For the winner + one guest</p></div>
+    </div>
+    <div class="m-ctawrap"><button class="pill pill--filled m-cta" data-open="entry">Free to Enter Subscribe Now</button></div>
+  </section>
+
+  <section id="m-details" aria-label="Key dates and details">
+    <img class="abs m-d-photo" data-asset="detailsBg" alt="" />
+    <div class="abs m-d-wash"></div><div class="abs m-d-grad"></div>
+    <h2 class="reveal">Don't miss<br />the draw.</h2>
+    <p class="lead reveal">Entry is free for Mega Rewards subscribers. Here's everything you need to know before entries close.</p>
+    <div class="m-tiles reveal">
+      <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">TBC</span></div>
+      <div class="tile"><span class="k">Entries close</span><span class="v">3 Jan 2027</span><span class="s">Time TBC</span></div>
+      <div class="tile"><span class="k">Winner drawn</span><span class="v">4 Jan 2027</span><span class="s">Time TBC</span></div>
+      <div class="tile"><span class="k">Draw location</span><span class="v">TBC</span><span class="s">To be confirmed</span></div>
+    </div>
+    <div class="m-ctas reveal">
+      <button class="pill pill--filled" data-open="entry">Free to Enter Subscribe Now</button>
+      <button class="pill pill--outline" data-open="tcs">Read terms &amp; conditions</button>
     </div>
   </section>
 
 </main>
 
-<!-- ================= ENTRY POPUP ================= -->
-<div class="modal" id="entry" aria-hidden="true">
-  <div class="popup" role="dialog" aria-modal="true" aria-labelledby="entry-title" aria-describedby="entry-desc">
-    <div class="popup__media">
-      <img src="assets/popup-sailing.jpg" alt="" width="440" height="832">
-      <!-- Draw date from the T&Cs: Friday 4 December 2026, 10:00am ACDT -->
-      <p class="chip">Draw on <b>Friday, 4th December 2026</b></p>
+<!-- ============================ ENTRY MODAL ============================ -->
+<div class="modal" id="entry" role="dialog" aria-modal="true" aria-labelledby="entry-title">
+  <div class="panel">
+    <button class="close" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <span class="eyebrow">10–11 January 2027 · Melbourne</span>
+    <h3 id="entry-title">Enter to win</h3>
+    <p class="lead">Subscribe to Mega Rewards for free and you're in the draw for the ultimate basketball getaway.</p>
+    <div class="countdown" aria-label="Time until entries close">
+      <div><b id="cd-d">00</b><span>Days</span></div><div><b id="cd-h">00</b><span>Hours</span></div><div><b id="cd-m">00</b><span>Mins</span></div><div><b id="cd-s">00</b><span>Secs</span></div>
     </div>
-
-    <div class="popup__panel">
-      <button class="popup__close" type="button" data-close aria-label="Close entry form">
-        <svg viewBox="0 0 16 16" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg>
-      </button>
-
-      <div class="popup__body">
-        <div class="popup__title">
-          <h2 id="entry-title">Enter Giveaway</h2>
-          <p id="entry-desc">Your MEGA moment starts here.</p>
-        </div>
-
-        <!-- TODO (developer): set data-endpoint to the real entry API. Without it, the form validates and shows the success screen only. -->
-        <form class="form" id="entry-form" novalidate data-endpoint="">
-          <div class="fields">
-            <div class="field"><label for="f-first">First Name</label><input id="f-first" name="firstName" autocomplete="given-name" required><p class="err" id="e-first"></p></div>
-            <div class="field"><label for="f-last">Last Name</label><input id="f-last" name="lastName" autocomplete="family-name" required><p class="err" id="e-last"></p></div>
-            <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="04xx xxx xxx" required><p class="err" id="e-phone"></p></div>
-            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" required><p class="err" id="e-email"></p></div>
-            <div class="field"><label for="f-suburb">Suburb</label><input id="f-suburb" name="suburb" autocomplete="address-level2" required><p class="err" id="e-suburb"></p></div>
-            <div class="field"><label for="f-state">State</label>
-              <select id="f-state" name="state" autocomplete="address-level1" required>
-                <option value="" disabled selected>Select</option>
-                <option>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option>
-              </select><p class="err" id="e-state"></p></div>
-          </div>
-
-          <fieldset class="offers" id="offers">
-            <legend class="offer-label">Partner Offerings You're Interested In (Select all that apply) *</legend>
-            <div class="offer-grid">
-              <label class="offer"><input type="checkbox" name="offers" value="Tech & Services">Tech &amp; Services</label>
-              <label class="offer"><input type="checkbox" name="offers" value="Finance & Rewards">Finance &amp; Rewards</label>
-              <label class="offer"><input type="checkbox" name="offers" value="Travel">Travel</label>
-              <label class="offer"><input type="checkbox" name="offers" value="Entertainment & Experience">Entertainment &amp; Experience</label>
-              <label class="offer"><input type="checkbox" name="offers" value="Everyday Essentials">Everyday Essentials</label>
-              <label class="offer"><input type="checkbox" name="offers" value="Shopping & Lifestyle">Shopping &amp; Lifestyle</label>
-            </div>
-            <p class="err" id="e-offers"></p>
-          </fieldset>
-
-          <div>
-            <label class="consent"><input type="checkbox" id="f-consent" name="consent" required>
-              <span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="#" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
-            <p class="err" id="e-consent"></p>
-          </div>
-
-          <button class="submit" type="submit">Free to Subscribe</button>
-        </form>
-
-        <div class="success" role="status" aria-live="polite" tabindex="-1">
-          <h2>You're in!</h2>
-          <p>Thanks for entering the $500 BCF Voucher Giveaway. Two quick steps to make your entry count:</p>
-          <ol>
-            <li><span><strong>Verify your email.</strong> Log in at megarewards.au/login. Your entry is only included in the draw once your email is verified, and you must still be a subscriber when entries close.</span></li>
-            <li><span><strong>Earn up to 3 bonus entries.</strong> Follow Mega Rewards on Facebook, Instagram and TikTok, find the hidden code in each bio, then enter it in your dashboard.</span></li>
-          </ol>
-          <div class="success__btns">
-            <a class="submit" href="https://megarewards.au/login">Verify my email</a>
-            <a class="btn-line" href="https://megarewards.au/mydashboard/#giveaways">Go to my dashboard</a>
-          </div>
-        </div>
+    <form id="entry-form" novalidate>
+      <div class="two">
+        <label class="f">First name<input name="first" autocomplete="given-name" required /><small>Please enter your first name</small></label>
+        <label class="f">Last name<input name="last" autocomplete="family-name" required /><small>Please enter your last name</small></label>
       </div>
+      <label class="f">Email<input name="email" type="email" autocomplete="email" inputmode="email" required /><small>Please enter a valid email</small></label>
+      <label class="f">Mobile<input name="mobile" type="tel" autocomplete="tel" inputmode="tel" required /><small>Please enter a valid Australian mobile number</small></label>
+      <label class="check" id="agree-wrap"><input type="checkbox" name="agree" /> <span>I agree to subscribe to Mega Rewards and accept the <a href="#" data-open="tcs">terms &amp; conditions</a>.</span></label>
+      <button class="pill pill--filled submit" type="submit">Free to Enter Subscribe Now</button>
+    </form>
+    <div class="success" aria-live="polite">
+      <div class="tick"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <h3>You're in!</h3>
+      <p class="lead">Thanks <span id="who"></span>, your entry is confirmed. The winner is drawn on 4 January 2027. Good luck!</p>
+      <button class="pill pill--outline" data-close style="margin-top:24px; padding:14px 28px; font-weight:600;">Back to the page</button>
+    </div>
+    <p class="demo-note">Prototype: entries are not sent anywhere.</p>
+  </div>
+</div>
+
+<!-- ============================ T&Cs MODAL ============================ -->
+<div class="modal" id="tcs" role="dialog" aria-modal="true" aria-labelledby="tcs-title">
+  <div class="panel">
+    <button class="close" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <span class="eyebrow">Mega Rewards × NBL</span>
+    <h3 id="tcs-title">Terms &amp; conditions</h3>
+    <div class="tcs">
+      <p><strong>Placeholder.</strong> The full terms and conditions will be supplied by Mega Rewards.</p>
+      <p><strong>Entry:</strong> Free. Register as a Mega Rewards subscriber to enter. Entries close 3 January 2027 (time TBC).</p>
+      <p><strong>Draw:</strong> 4 January 2027 (time and location TBC). Winner notified on the day of the draw.</p>
+      <p><strong>Prize:</strong> One winner + one guest. $1,000 to spend at Foot Locker Chadstone with an exclusive 2-hour shopping experience with DJ Vasiljevic; 2 tickets to South East Melbourne Phoenix vs New Zealand Breakers, Sunday 10 January 2027 at John Cain Arena; return domestic flights to Melbourne (where required) and 1 night's accommodation. Total prize value TBC.</p>
     </div>
   </div>
 </div>
 
 <script>
-/* Hero slideshow: Camping → Boating → Fishing, crossfading every 5s.
-   Swipe left/right on phones to change slide. Pauses when the tab is hidden. */
-(() => {
-  const slides = [...document.querySelectorAll('.hero .slide')];
-  const hero = document.getElementById('hero');
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  let i = 0, timer;
-  const show = n => {
-    i = (n + slides.length) % slides.length;
-    slides.forEach((s, k) => s.classList.toggle('is-active', k === i));
-  };
-  const start = () => { clearInterval(timer); timer = setInterval(() => show(i + 1), 5000); };
-  document.addEventListener('visibilitychange', () => document.hidden ? clearInterval(timer) : start());
-  let x0 = null;
-  hero.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
-  hero.addEventListener('touchend', e => {
-    if (x0 === null) return;
-    const dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 50) { show(i + (dx < 0 ? 1 : -1)); start(); }
-    x0 = null;
-  });
-  start();
-})();
-</script>
-<script>
-/* Entry popup: opens on first visit and from every "Enter" button. */
-(() => {
-  const modal = document.getElementById('entry');
-  const popup = modal.querySelector('.popup');
-  const form = document.getElementById('entry-form');
-  const closeBtn = modal.querySelector('[data-close]');
-  let lastFocus = null;
+/* ----------------------------------------------------------------------------
+   IMAGE ASSETS: temporary Figma export links (valid ~7 days from 9 Dec 2026).
+   For launch, export each layer from Figma and replace the URL with a local path,
+   e.g. mHero: "assets/hero-mobile.png".
+---------------------------------------------------------------------------- */
+const ASSETS = {
+  // desktop hero (Frame 6)
+  dHero1:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/d56c9.png",
+  dHero2:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/d0c39.png",
+  dHero3:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/4e8ba.png",
+  dLogoX:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/a6710.svg",
+  dLogoNbl: "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/d6f77.svg",
+  dDivider: "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/ae13b.svg",
+  logoMega: "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/407b1.png",
+  // mobile hero (Mobile — Landing 390)
+  mHero:    "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/cc336.png",
+  mLogoX:   "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/aeb51.svg",
+  mLogoNbl: "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/d3b1d.svg",
+  mDivider: "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/278fa.svg",
+  // prize cards (shared)
+  cardShop:      "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/5a5cf.png",
+  cardMelb:      "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/d3de2.png",
+  cardArenaFill: "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/0ad79.png",
+  cardArena:     "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/17e80.png",
+  // details background (shared)
+  detailsBg: "https://www.figma.com/api/mcp/asset/cbb2bce1-aff1-4e84-b936-374ed6ee4b98/95021.png"
+};
+document.querySelectorAll("[data-asset]").forEach(img => { const u = ASSETS[img.dataset.asset]; if (u) { img.src = u; img.decoding = "async"; } });
 
-  const focusables = () => [...popup.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select,textarea,[tabindex]:not([tabindex="-1"])')]
-    .filter(el => el.offsetParent !== null || el === closeBtn);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const isDesk = () => matchMedia("(min-width: 1100px)").matches;
+const root = document.documentElement;
 
-  function open() {
-    lastFocus = document.activeElement;
-    modal.classList.add('is-open'); modal.setAttribute('aria-hidden', 'false');
-    document.documentElement.classList.add('modal-open');
-    modal.scrollTop = 0; popup.querySelector('.popup__panel').scrollTop = 0;
-    setTimeout(() => (window.matchMedia('(hover: hover)').matches ? document.getElementById('f-first') : closeBtn).focus({ preventScroll: true }), 50);
+/* ---------- desktop: scale the 1920px artboard to the viewport ---------- */
+function fit() { root.style.setProperty("--s", window.innerWidth / 1920); }
+fit();
+
+/* ---------- keep display type inside its Figma box whichever font loads ---------- */
+function fitText(el, max) {
+  if (!el || !el.offsetParent) return;
+  el.style.fontSize = ""; const base = parseFloat(getComputedStyle(el).fontSize); let size = base;
+  while (el.scrollWidth > max && size > base * .5) { size -= .5; el.style.fontSize = size + "px"; }
+}
+function fitAll() {
+  document.querySelectorAll(".desk .headline span").forEach(el => fitText(el, 800));
+  fitText(document.querySelector(".desk .amount"), 158);
+  fitText(document.querySelector(".desk .secondary p"), 290);
+  const mc = document.querySelector(".m-content");
+  if (mc && mc.offsetParent) {
+    const w = mc.clientWidth - 40, u = w / 350;
+    document.querySelectorAll(".m-content .headline span").forEach(el => fitText(el, w));
+    fitText(document.querySelector(".m-content .amount"), 110 * u);
+    fitText(document.querySelector(".m-content .secondary p"), 201 * u);
   }
-  function close() {
-    modal.classList.remove('is-open'); modal.setAttribute('aria-hidden', 'true');
-    document.documentElement.classList.remove('modal-open');
-    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+let rz; addEventListener("resize", () => { fit(); cancelAnimationFrame(rz); rz = requestAnimationFrame(fitAll); });
+document.fonts.ready.then(fitAll); fitAll();
+
+/* ---------- entrance + desktop parallax ---------- */
+requestAnimationFrame(() => document.querySelectorAll(".hero").forEach(h => h.classList.add("is-in")));
+const dHero = document.getElementById("d-hero");
+if (!reduce) {
+  const layers = [...dHero.querySelectorAll(".layer")];
+  dHero.addEventListener("mousemove", e => {
+    const r = dHero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    layers.forEach(l => { const d = +l.dataset.depth; l.style.transform = `translate(${-x * d}px, ${-y * d}px)`; });
+  });
+  dHero.addEventListener("mouseleave", () => layers.forEach(l => l.style.transform = ""));
+}
+
+/* ---------- scroll reveals ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll(".reveal, #d-fan").forEach(el => io.observe(el));
+
+/* ---------- desktop: link prize cards <-> columns ---------- */
+const dCards = [...document.querySelectorAll(".desk .card")], dCols = [...document.querySelectorAll(".desk .prize-col")];
+function dActivate(n) { dCards.forEach(c => c.classList.toggle("is-active", c.dataset.prize === n)); dCols.forEach(c => c.classList.toggle("is-active", c.dataset.prize === n)); }
+[...dCards, ...dCols].forEach(el => {
+  el.addEventListener("mouseenter", () => dActivate(el.dataset.prize));
+  el.addEventListener("mouseleave", () => dActivate(null));
+  el.addEventListener("focus", () => dActivate(el.dataset.prize));
+  el.addEventListener("blur", () => dActivate(null));
+});
+dCards.forEach(c => {
+  const pick = () => { dActivate(c.dataset.prize); document.querySelector(`.desk .prize-col[data-prize="${c.dataset.prize}"]`).scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); };
+  c.addEventListener("click", pick);
+  c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+});
+
+/* ---------- mobile: swipe carousel ---------- */
+const track = document.getElementById("m-track");
+const slides = [...track.querySelectorAll(".m-slide")];
+const dots = [...document.querySelectorAll("#m-dots button")];
+const mCols = [...document.querySelectorAll(".mob .prize-col")];
+let current = -1;
+function setCurrent(i) {
+  if (i === current) return; current = i;
+  slides.forEach((s, k) => { s.classList.toggle("is-current", k === i); s.setAttribute("aria-current", k === i ? "true" : "false"); });
+  dots.forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
+  mCols.forEach(c => c.classList.toggle("is-active", c.dataset.prize === slides[i].dataset.prize));
+}
+function goTo(i, smooth = true) {
+  const s = slides[i]; if (!s) return;
+  track.scrollTo({ left: s.offsetLeft - (track.clientWidth - s.offsetWidth) / 2, behavior: smooth && !reduce ? "smooth" : "auto" });
+}
+function nearest() {
+  const mid = track.scrollLeft + track.clientWidth / 2; let best = 0, dist = Infinity;
+  slides.forEach((s, k) => { const d = Math.abs(s.offsetLeft + s.offsetWidth / 2 - mid); if (d < dist) { dist = d; best = k; } });
+  return best;
+}
+let st; track.addEventListener("scroll", () => { cancelAnimationFrame(st); st = requestAnimationFrame(() => setCurrent(nearest())); }, { passive: true });
+slides.forEach((s, k) => {
+  s.addEventListener("click", () => { if (k !== current) goTo(k); else document.querySelector(`.mob .prize-col[data-prize="${s.dataset.prize}"]`).scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); });
+  s.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); goTo(Math.min(k + 1, 2)); slides[Math.min(k + 1, 2)].focus({ preventScroll: true }); } if (e.key === "ArrowLeft") { e.preventDefault(); goTo(Math.max(k - 1, 0)); slides[Math.max(k - 1, 0)].focus({ preventScroll: true }); } });
+});
+dots.forEach(d => d.addEventListener("click", () => goTo(+d.dataset.go)));
+function initCarousel() { if (!isDesk()) { goTo(1, false); setCurrent(1); } }
+initCarousel(); addEventListener("resize", () => { if (!isDesk() && current >= 0) goTo(current, false); });
+matchMedia("(min-width: 1100px)").addEventListener("change", initCarousel);
+
+/* ---------- modals ---------- */
+let lastFocus = null;
+function openModal(id) {
+  document.querySelectorAll(".modal.is-open").forEach(m => m.classList.remove("is-open"));
+  const m = document.getElementById(id); lastFocus = document.activeElement;
+  m.classList.add("is-open"); document.body.style.overflow = "hidden";
+  setTimeout(() => (m.querySelector("input") || m.querySelector(".close")).focus({ preventScroll: true }), 50);
+}
+function closeModal() {
+  document.querySelectorAll(".modal.is-open").forEach(m => m.classList.remove("is-open"));
+  document.body.style.overflow = ""; lastFocus && lastFocus.focus({ preventScroll: true });
+}
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if (o) { e.preventDefault(); openModal(o.dataset.open); return; }
+  if (e.target.closest("[data-close]") || e.target.classList.contains("modal")) closeModal();
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeModal();
+  if (e.key === "Tab") {
+    const m = document.querySelector(".modal.is-open"); if (!m) return;
+    const f = [...m.querySelectorAll("button, input, a[href]")].filter(x => x.offsetParent);
+    if (!f.length) return; const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
+});
 
-  // every entry CTA opens the popup (falls back to the hosted entry page without JS)
-  document.querySelectorAll('a[href*="go.megarewards.au/bcf-voucher-giveaway"]').forEach(a =>
-    a.addEventListener('click', e => { e.preventDefault(); open(); }));
-  closeBtn.addEventListener('click', close);
-  modal.addEventListener('mousedown', e => { if (e.target === modal) close(); });
-  document.addEventListener('keydown', e => {
-    if (!modal.classList.contains('is-open')) return;
-    if (e.key === 'Escape') close();
-    if (e.key === 'Tab') {
-      const f = focusables(); if (!f.length) return;
-      const first = f[0], last = f[f.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
+/* ---------- countdown to entries close (3 Jan 2027, 11:59pm AEDT placeholder) ---------- */
+const closeAt = new Date("2027-01-03T23:59:00+11:00").getTime();
+const pad = n => String(n).padStart(2, "0");
+function tick() {
+  let s = Math.max(0, Math.floor((closeAt - Date.now()) / 1000));
+  const d = Math.floor(s / 86400); s %= 86400; const h = Math.floor(s / 3600); s %= 3600; const m = Math.floor(s / 60); s %= 60;
+  document.getElementById("cd-d").textContent = pad(d); document.getElementById("cd-h").textContent = pad(h);
+  document.getElementById("cd-m").textContent = pad(m); document.getElementById("cd-s").textContent = pad(s);
+}
+tick(); setInterval(tick, 1000);
 
-  // first view: show once per browser session
-  let seen = false;
-  try { seen = sessionStorage.getItem('bcf-entry-seen') === '1'; sessionStorage.setItem('bcf-entry-seen', '1'); } catch (e) {}
-  if (!seen) setTimeout(open, 700);
-
-  // ---------- validation ----------
-  const v = {
-    'f-first': x => x.trim() ? '' : 'Please enter your first name.',
-    'f-last': x => x.trim() ? '' : 'Please enter your last name.',
-    'f-phone': x => /^(0[2-478]\d{8}|61[2-478]\d{8})$/.test(x.replace(/\D/g, '')) ? '' : 'Please enter a valid Australian phone number.',
-    'f-email': x => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(x.trim()) ? '' : 'Please enter a valid email address.',
-    'f-suburb': x => x.trim() ? '' : 'Please enter your suburb.',
-    'f-state': x => x ? '' : 'Please choose your state.'
-  };
-  const errFor = id => document.getElementById('e-' + id.slice(2));
-  function check(input) {
-    const msg = v[input.id](input.value);
-    errFor(input.id).textContent = msg;
-    input.closest('.field').classList.toggle('is-invalid', !!msg);
-    input.setAttribute('aria-invalid', msg ? 'true' : 'false');
-    if (msg) input.setAttribute('aria-describedby', errFor(input.id).id); else input.removeAttribute('aria-describedby');
-    return !msg;
-  }
-  Object.keys(v).forEach(id => {
-    const el = document.getElementById(id);
-    el.addEventListener('blur', () => { if (el.value) check(el); });
-    el.addEventListener('input', () => { if (el.closest('.field').classList.contains('is-invalid')) check(el); });
-    el.addEventListener('change', () => { if (el.tagName === 'SELECT') check(el); });
-  });
-  const offerBoxes = [...form.querySelectorAll('input[name="offers"]')];
-  const checkOffers = () => { const ok = offerBoxes.some(b => b.checked); document.getElementById('e-offers').textContent = ok ? '' : 'Please select at least one.'; return ok; };
-  offerBoxes.forEach(b => b.addEventListener('change', () => { b.parentElement.classList.toggle('is-on', b.checked); if (document.getElementById('e-offers').textContent) checkOffers(); }));
-  const consent = document.getElementById('f-consent');
-  const checkConsent = () => { const ok = consent.checked; document.getElementById('e-consent').textContent = ok ? '' : 'Please confirm to continue.'; return ok; };
-  consent.addEventListener('change', () => { if (document.getElementById('e-consent').textContent) checkConsent(); });
-
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const okFields = Object.keys(v).map(id => check(document.getElementById(id)));
-    const ok = okFields.every(Boolean) & checkOffers() & checkConsent();
-    if (!ok) {
-      const firstBad = form.querySelector('[aria-invalid="true"]') || (!offerBoxes.some(b => b.checked) && offerBoxes[0]) || (!consent.checked && consent);
-      if (firstBad) { firstBad.focus(); firstBad.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
-      return;
-    }
-    const btn = form.querySelector('.submit');
-    btn.setAttribute('aria-busy', 'true'); btn.textContent = 'Submitting…';
-    const data = Object.fromEntries(new FormData(form)); data.offers = offerBoxes.filter(b => b.checked).map(b => b.value);
-    try {
-      if (form.dataset.endpoint) {
-        const res = await fetch(form.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
-        if (!res.ok) throw new Error(res.status);
-      }
-      popup.classList.add('is-done');
-      popup.querySelector('.popup__panel').scrollTop = 0; modal.scrollTop = 0;
-      popup.querySelector('.success').focus();
-    } catch (err) {
-      document.getElementById('e-consent').textContent = 'Something went wrong. Please try again.';
-    } finally {
-      btn.removeAttribute('aria-busy'); btn.textContent = 'Free to Subscribe';
-    }
-  });
-})();
+/* ---------- entry form validation ---------- */
+const form = document.getElementById("entry-form");
+const rules = {
+  first: v => v.trim().length > 0, last: v => v.trim().length > 0,
+  email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
+  mobile: v => /^(\+?61|0)4\d{8}$/.test(v.replace(/[\s-]/g, ""))
+};
+form.addEventListener("input", e => { const l = e.target.closest("label.f"); if (l) l.classList.remove("err"); if (e.target.name === "agree") document.getElementById("agree-wrap").classList.remove("err"); });
+form.addEventListener("submit", e => {
+  e.preventDefault(); let ok = true, firstBad = null;
+  for (const [name, test] of Object.entries(rules)) { const input = form.elements[name], bad = !test(input.value); input.closest("label").classList.toggle("err", bad); if (bad) { ok = false; firstBad ||= input; } }
+  const agree = form.elements.agree; document.getElementById("agree-wrap").classList.toggle("err", !agree.checked);
+  if (!agree.checked) { ok = false; firstBad ||= agree; }
+  if (!ok) { firstBad.focus(); return; }
+  const btn = form.querySelector(".submit"); btn.disabled = true; btn.textContent = "Entering…";
+  setTimeout(() => {
+    document.getElementById("who").textContent = form.elements.first.value.trim();
+    document.querySelector("#entry .panel").classList.add("is-done");
+    btn.disabled = false; btn.textContent = "Free to Enter Subscribe Now";
+  }, 900);
+});
+document.getElementById("entry").addEventListener("transitionend", e => {
+  if (e.target.id === "entry" && !e.target.classList.contains("is-open")) { form.reset(); e.target.querySelector(".panel").classList.remove("is-done"); }
+});
 </script>
 </body>
 </html>
