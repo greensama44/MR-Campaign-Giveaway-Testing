@@ -166,18 +166,18 @@
   /* =====================================================================
      MOBILE / TABLET (<1100px): Figma "Mobile — Landing (390)", fluid
      ===================================================================== */
-  .mob { position: relative; width: 100%; max-width: 600px; margin: 0 auto; overflow: hidden; }
+  .mob { position: relative; width: 100%; overflow: hidden; }
   .mob section { position: relative; background: var(--ink); }
 
   /* hero: content on top, key visual (one composite image) behind */
-  #m-hero { min-height: 991px; overflow: hidden; }
+  #m-hero { min-height: 991px; overflow: hidden; background: linear-gradient(180deg, #490300 0%, #4f0400 25%, #600400 45%, #790502 60%, #a8040c 82%, #bf050e 100%); }
   .m-visual { left: 50%; top: -29px; width: 638px; height: 1272px; transform: translateX(-50%); overflow: hidden; pointer-events: none; }
   .m-visual img { position: absolute; left: -75.59%; top: .03%; width: 175.55%; height: 99.96%; max-width: none; }
-  .m-content { position: relative; z-index: 1; padding: 59px 20px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; container-type: inline-size; }
-  .m-content > * { --u: calc(100cqw / 350); } /* 1 Figma px at 390 wide */
+  .m-content { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; padding: 59px 20px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; container-type: inline-size; }
+  .m-content > * { --u: min(calc(100cqw / 350), 1.2px); } /* 1 Figma px at 390 wide, capped at 1.2× */
   .m-logos { position: relative; width: 166.32px; height: 41.76px; }
   .m-content .headline { font-size: calc(var(--u) * 54); line-height: .887; }
-  .m-content .prizebox { width: 100%; height: calc(var(--u) * 99.306); border-radius: calc(var(--u) * 9.028); }
+  .m-content .prizebox { width: calc(var(--u) * 350); height: calc(var(--u) * 99.306); border-radius: calc(var(--u) * 9.028); }
   .m-content .prizebox .amount { left: calc(var(--u) * 11.81); top: calc(var(--u) * 22.92); font-size: calc(var(--u) * 62.5); letter-spacing: calc(var(--u) * -1.875); }
   .m-content .prizebox .divider { left: calc(var(--u) * 124.3); top: 0; width: calc(var(--u) * 1.39); height: 100%; }
   .m-content .prizebox .divider img { width: 100%; height: 100%; }
@@ -197,33 +197,34 @@
   .dots { display: flex; gap: 8px; align-items: center; }
   .dots button { width: 8px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.3); transition: width .3s var(--ease), background-color .3s; }
   .dots button[aria-current="true"] { width: 22px; background: var(--yellow); }
-  .m-title { font-weight: 500; font-size: 28px; line-height: 1.2; text-align: center; padding: 0 20px; max-width: 390px; }
-  .m-list { width: 100%; padding: 0 20px; display: flex; flex-direction: column; gap: 24px; }
+  .m-title { font-weight: 500; font-size: 28px; line-height: 1.2; text-align: center; padding: 0 20px; max-width: 420px; }
+  .m-list { width: 100%; max-width: 600px; padding: 0 20px; display: flex; flex-direction: column; gap: 24px; }
   .mob .prize-col { padding-top: 22px; gap: 10px; }
   .mob .prize-col .row { gap: 12px; } .mob .prize-col .num { font-size: 14px; } .mob .prize-col h3 { font-size: 20px; } .mob .prize-col p { font-size: 13px; }
-  .m-ctawrap { width: 100%; padding: 0 20px; }
+  .m-ctawrap { width: 100%; max-width: 600px; padding: 0 20px; }
 
   /* details */
   #m-details { padding: 64px 20px; display: flex; flex-direction: column; align-items: center; gap: 28px; overflow: hidden; text-align: center; }
-  .m-d-photo { left: calc(50% - 615px); top: -60px; width: 1100px; height: 1000px; filter: blur(9px); object-fit: cover; }
+  .m-d-photo { left: calc(50% - 615px); top: -60px; width: max(1100px, calc(100% + 160px)); height: 1000px; filter: blur(9px); object-fit: cover; }
   .m-d-wash { inset: -20px; background: rgba(199,5,0,.72); mix-blend-mode: multiply; }
   .m-d-grad { inset: -20px; background: linear-gradient(180deg, rgba(64,0,0,.6), rgba(64,0,0,.2)); }
   #m-details > :not(.abs) { position: relative; }
   #m-details h2 { font-weight: 600; font-size: 48px; line-height: 1; letter-spacing: -1px; max-width: 350px; }
   #m-details .lead { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.85); max-width: 400px; }
-  .m-tiles { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; container-type: inline-size; }
+  .m-tiles { width: 100%; max-width: 560px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; container-type: inline-size; }
   .mob .tile { padding: 16px; border-radius: 16px; gap: 6px; }
   .mob .tile .k { font-size: 12px; } .mob .tile .s { font-size: 12px; }
   .mob .tile .v { font-size: min(28px, calc(24 * 100cqw / 350)); letter-spacing: -.3px; }
-  .m-ctas { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+  .m-ctas { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 12px; }
   .m-ctas .pill { width: 100%; padding: 18px 28px; }
   .m-ctas .pill--filled { font-size: 14px; } .m-ctas .pill--outline { font-size: 16px; font-weight: 600; }
 
   /* tablets: keep the phone design in a centred column, with a soft full-bleed backdrop */
   .backdrop { display: none; }
-  @media (min-width: 601px) and (max-width: 1099px) {
-    .backdrop { display: block; position: fixed; inset: -60px; z-index: -1; background: radial-gradient(ellipse at 50% 0%, rgba(225,6,0,.35), transparent 60%), var(--ink); }
-    .mob { box-shadow: 0 0 120px rgba(0,0,0,.6); }
+  /* tablets / wide phones: the 638px-wide key visual fades softly into the hero background */
+  @media (min-width: 560px) {
+    .m-visual { -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+                        mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%); }
   }
 
   /* ============================ MODALS ============================ */
@@ -562,7 +563,7 @@ function fitAll() {
   fitText(document.querySelector(".desk .secondary p"), 290);
   const mc = document.querySelector(".m-content");
   if (mc && mc.offsetParent) {
-    const w = mc.clientWidth - 40, u = w / 350;
+    const w = mc.clientWidth - 40, u = Math.min(w / 350, 1.2); // same cap as the CSS --u
     document.querySelectorAll(".m-content .headline span").forEach(el => fitText(el, w));
     fitText(document.querySelector(".m-content .amount"), 110 * u);
     fitText(document.querySelector(".m-content .secondary p"), 201 * u);
