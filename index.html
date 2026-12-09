@@ -48,6 +48,14 @@
   .prizebox .secondary { overflow: hidden; }
   .prizebox .secondary p { font-family: var(--display); font-weight: 700; line-height: .9; color: #fff; white-space: nowrap; width: max-content; }
 
+  /* ---------- shared: experience date pill ---------- */
+  .date-pill { display: inline-flex; align-items: center; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.35); color: #fff; font-weight: 500; white-space: nowrap; }
+  .date-pill .dot { border-radius: 50%; background: var(--yellow); flex: none; }
+  .desk .date-pill { gap: 10px; padding: 10px 20px 10px 18px; font-size: 16px; }
+  .desk .date-pill .dot { width: 8px; height: 8px; }
+  .mob .date-pill { gap: 8px; padding: 8px 16px 8px 14px; font-size: 13px; }
+  .mob .date-pill .dot { width: 6px; height: 6px; }
+
   /* ---------- shared: card body (photo card internals at 340×480) ---------- */
   .cardbody { position: relative; width: 340px; height: 480px; overflow: hidden; }
   .cardbody .shade { left: 0; top: 280px; width: 340px; height: 200px; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.6)); }
@@ -75,7 +83,7 @@
   /* ---------- shared: motion ---------- */
   .rise { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
   .is-in .rise { opacity: 1; transform: none; }
-  .is-in .rise:nth-child(2) { transition-delay: .08s } .is-in .rise:nth-child(3) { transition-delay: .16s } .is-in .rise:nth-child(4) { transition-delay: .24s } .is-in .rise:nth-child(5) { transition-delay: .32s }
+  .is-in .rise:nth-child(2) { transition-delay: .08s } .is-in .rise:nth-child(3) { transition-delay: .16s } .is-in .rise:nth-child(4) { transition-delay: .24s } .is-in .rise:nth-child(5) { transition-delay: .32s } .is-in .rise:nth-child(6) { transition-delay: .4s }
   .reveal { opacity: 0; transform: translateY(30px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
   .reveal.is-in { opacity: 1; transform: none; }
 
@@ -276,8 +284,9 @@
             <img class="abs" data-asset="dLogoX" alt="" style="left:113px; top:24px; width:10px; height:10px;" />
             <img class="abs" data-asset="dLogoNbl" alt="NBL" style="left:132px; top:0; width:99px; height:58px;" />
           </div>
+          <div class="date-pill rise"><span class="dot"></span>10–11 January 2027&nbsp;&nbsp;·&nbsp;&nbsp;Melbourne</div>
           <div class="headlines rise">
-            <h1 class="headline"><span>Win the ultimate</span><span class="grad">Basketball getaway</span></h1>
+            <h1 class="headline"><span>Win the ultimate</span><span class="grad">Basketball getaway</span><span>For two</span></h1>
             <div class="prizebox">
               <p class="abs amount">$1,000</p>
               <div class="abs divider"><img data-asset="dDivider" alt="" /></div>
@@ -295,7 +304,7 @@
           <div class="abs card-wrap" style="left:439.83px; top:150px; width:388.311px; height:512.91px;">
             <div class="card cardbody" style="--r:6deg; background:#292121;" tabindex="0" role="button" data-prize="1" aria-label="The shopping experience">
               <div class="abs" style="left:calc(50% - .03px); top:calc(50% - 5.05px); width:367.776px; height:490.245px; transform:translate(-50%,-50%) rotate(-0.92deg);">
-                <img class="cover photo" data-asset="cardShop" alt="Foot Locker Chadstone store interior" />
+                <img class="cover photo" data-asset="cardShop" alt="Inside the Foot Locker store: sneaker wall, apparel racks and graffiti mural" />
               </div>
               <div class="abs shade"></div><div class="abs label">$1,000 at Foot Locker</div>
             </div>
@@ -360,7 +369,8 @@
         <img class="abs" data-asset="mLogoX" alt="" style="left:81.36px; top:17.28px; width:7.2px; height:7.2px;" />
         <img class="abs" data-asset="mLogoNbl" alt="NBL" style="left:95.04px; top:0; width:71.28px; height:41.76px;" />
       </div>
-      <h1 class="headline rise"><span>Win the ultimate</span><span class="grad">Basketball getaway</span></h1>
+      <div class="date-pill rise"><span class="dot"></span>10–11 January 2027&nbsp;&nbsp;·&nbsp;&nbsp;Melbourne</div>
+      <h1 class="headline rise"><span>Win the ultimate</span><span class="grad">Basketball getaway</span><span>For two</span></h1>
       <div class="prizebox rise">
         <p class="abs amount">$1,000</p>
         <div class="abs divider"><img data-asset="mDivider" alt="" /></div>
@@ -376,7 +386,7 @@
     <div class="m-track" id="m-track" role="region" aria-roledescription="carousel" aria-label="Prize experiences">
       <div class="m-slide" data-prize="1" tabindex="0" role="group" aria-label="1 of 3: The shopping experience">
         <div class="cardbody" style="background:#292121;">
-          <div class="abs" style="left:calc(50% - .03px); top:calc(50% - 5.05px); width:367.776px; height:490.245px; transform:translate(-50%,-50%) rotate(-0.92deg);"><img class="cover photo" data-asset="cardShop" alt="Foot Locker Chadstone store interior" /></div>
+          <div class="abs" style="left:calc(50% - .03px); top:calc(50% - 5.05px); width:367.776px; height:490.245px; transform:translate(-50%,-50%) rotate(-0.92deg);"><img class="cover photo" data-asset="cardShop" alt="Inside the Foot Locker store: sneaker wall, apparel racks and graffiti mural" /></div>
           <div class="abs shade"></div><div class="abs label">$1,000 at Foot Locker</div>
         </div>
       </div>
@@ -493,7 +503,7 @@ const ASSETS = {
   mLogoNbl: "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/d3b1d.svg",
   mDivider: "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/278fa.svg",
   // prize cards (shared)
-  cardShop:      "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/5a5cf.png",
+  cardShop:      "assets/footlocker-chadstone.jpg",
   cardMelb:      "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/d3de2.png",
   cardArenaFill: "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/0ad79.png",
   cardArena:     "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/17e80.png",
