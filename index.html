@@ -41,8 +41,8 @@
   /* ---------- shared: headline + $1,000 box (sizes driven by --u = one Figma pixel) ---------- */
   .headline { font-family: var(--display); font-style: italic; font-weight: 800; line-height: .787; text-transform: uppercase; }
   .headline span { display: block; white-space: nowrap; width: max-content; padding-right: .08em; }
-  .headline .grad { background: linear-gradient(90deg, #e60e17, #dd2223); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .prizebox { position: relative; background: var(--red); overflow: hidden; }
+  .headline .grad { color: #fff; } /* all headline lines white for contrast on the red key visual */
+  .prizebox { position: relative; background: #520008; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,210,0,.35), 0 12px 30px rgba(38,0,0,.35); }
   .prizebox .amount { font-family: var(--display); font-weight: 700; line-height: .85; color: var(--yellow); white-space: nowrap; width: max-content; }
   .prizebox .divider img { object-fit: fill; }
   .prizebox .secondary { overflow: hidden; }
@@ -109,7 +109,7 @@
   .desk .prizebox .divider img { width: 2px; height: 143px; }
   .desk .prizebox .secondary { left: 202px; top: 35px; width: 290px; padding-bottom: 6px; }
   .desk .prizebox .secondary p { font-size: 40px; }
-  .desk .intro { width: 659px; font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82); }
+  .desk .intro { width: 659px; font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.92); }
   .desk .cta-hero { padding: 20px 36px; font-size: 16px; }
 
   #d-prizes { height: 1332px; }
@@ -164,7 +164,7 @@
   .m-content .prizebox .divider img { width: 100%; height: 100%; }
   .m-content .prizebox .secondary { left: calc(var(--u) * 140.28); top: calc(var(--u) * 24.31); width: calc(var(--u) * 201.389); padding-bottom: calc(var(--u) * 4); }
   .m-content .prizebox .secondary p { font-size: calc(var(--u) * 27.778); }
-  .m-intro { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.82); }
+  .m-intro { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.92); }
   .m-cta { width: 100%; padding: 18px 28px; font-size: 14px; }
 
   /* prizes */
