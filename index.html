@@ -160,7 +160,7 @@
   .desk .d-copy p { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,.85); }
   .desk .tiles { display: flex; gap: 16px; width: 100%; }
   .desk .tile { width: 330px; padding: 24px 26px; border-radius: 20px; gap: 8px; }
-  .desk .tile .k { font-size: 15px; } .desk .tile .v { font-size: 40px; letter-spacing: -.4px; } .desk .tile .s { font-size: 14px; }
+  .desk .tile .k { font-size: 15px; } .desk .tile .v { font-size: 26px; } .desk .tile .s { font-size: 14px; }
   .desk .d-ctas { display: flex; gap: 14px; align-items: center; }
   .desk .d-ctas .pill { padding: 16px 30px; font-weight: 700; font-size: 16px; }
 
@@ -212,10 +212,10 @@
   #m-details > :not(.abs) { position: relative; }
   #m-details h2 { font-weight: 600; font-size: 48px; line-height: 1; letter-spacing: -1px; max-width: 350px; }
   #m-details .lead { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.85); max-width: 400px; }
-  .m-tiles { width: 100%; max-width: 560px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; container-type: inline-size; }
-  .mob .tile { padding: 16px; border-radius: 16px; gap: 6px; }
-  .mob .tile .k { font-size: 12px; } .mob .tile .s { font-size: 12px; }
-  .mob .tile .v { font-size: min(28px, calc(24 * 100cqw / 350)); letter-spacing: -.3px; }
+  .m-tiles { width: 100%; max-width: 560px; display: grid; grid-template-columns: 1fr; gap: 10px; text-align: left; container-type: inline-size; }
+  .mob .tile { padding: 16px 20px; border-radius: 16px; gap: 4px; white-space: normal; }
+  .mob .tile .k { font-size: 12px; } .mob .tile .s { font-size: 12px; line-height: 1.4; }
+  .mob .tile .v { font-size: 22px; }
   .m-ctas { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 12px; }
   .m-ctas .pill { width: 100%; padding: 18px 28px; }
   .m-ctas .pill--filled { font-size: 14px; } .m-ctas .pill--outline { font-size: 16px; font-weight: 600; }
@@ -466,10 +466,10 @@
         <div class="abs d-content">
           <div class="d-copy reveal"><h2>Don't miss the draw.</h2><p>Entry is free for Mega Rewards subscribers. Here's everything you need to know before entries close.</p></div>
           <div class="tiles reveal">
-            <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">TBC</span></div>
-            <div class="tile"><span class="k">Entries close</span><span class="v">3 Jan 2027</span><span class="s">Time TBC</span></div>
-            <div class="tile"><span class="k">Winner drawn</span><span class="v">4 Jan 2027</span><span class="s">Time TBC</span></div>
-            <div class="tile"><span class="k">Draw location</span><span class="v">TBC</span><span class="s">To be confirmed</span></div>
+            <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">One (1) winner</span></div>
+            <div class="tile"><span class="k">Entries close</span><span class="v">SUN 3RD JAN 2027</span><span class="s">9:00am ACDT</span></div>
+            <div class="tile"><span class="k">Winner drawn</span><span class="v">MON 4TH JAN 2027</span><span class="s">10:00am ACDT</span></div>
+            <div class="tile"><span class="k">Draw location</span><span class="v">RANDOMDRAWS</span><span class="s">Randomdraws.com Pty Ltd<br />3/55 Gawler Place, Adelaide SA 5000</span></div>
           </div>
           <div class="d-ctas reveal">
             <button class="pill pill--filled" data-open="entry">Free to Enter Subscribe Now</button>
@@ -550,10 +550,10 @@
     <h2 class="reveal">Don't miss<br />the draw.</h2>
     <p class="lead reveal">Entry is free for Mega Rewards subscribers. Here's everything you need to know before entries close.</p>
     <div class="m-tiles reveal">
-      <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">TBC</span></div>
-      <div class="tile"><span class="k">Entries close</span><span class="v">3 Jan 2027</span><span class="s">Time TBC</span></div>
-      <div class="tile"><span class="k">Winner drawn</span><span class="v">4 Jan 2027</span><span class="s">Time TBC</span></div>
-      <div class="tile"><span class="k">Draw location</span><span class="v">TBC</span><span class="s">To be confirmed</span></div>
+      <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">One (1) winner</span></div>
+      <div class="tile"><span class="k">Entries close</span><span class="v">SUN 3RD JAN 2027</span><span class="s">9:00am ACDT</span></div>
+      <div class="tile"><span class="k">Winner drawn</span><span class="v">MON 4TH JAN 2027</span><span class="s">10:00am ACDT</span></div>
+      <div class="tile"><span class="k">Draw location</span><span class="v">RANDOMDRAWS</span><span class="s">Randomdraws.com Pty Ltd<br />3/55 Gawler Place, Adelaide SA 5000</span></div>
     </div>
     <div class="m-ctas reveal">
       <button class="pill pill--filled" data-open="entry">Free to Enter Subscribe Now</button>
@@ -663,8 +663,8 @@
     <h3 id="tcs-title">Terms &amp; conditions</h3>
     <div class="tcs">
       <p><strong>Placeholder.</strong> The full terms and conditions will be supplied by Mega Rewards.</p>
-      <p><strong>Entry:</strong> Free. Register as a Mega Rewards subscriber to enter. Entries close 3 January 2027 (time TBC).</p>
-      <p><strong>Draw:</strong> 4 January 2027 (time and location TBC). Winner notified on the day of the draw.</p>
+      <p><strong>Entry:</strong> Free. Register as a Mega Rewards subscriber to enter. Entries close Sunday 3 January 2027, 9:00am ACDT.</p>
+      <p><strong>Draw:</strong> Monday 4 January 2027, 10:00am ACDT, at Randomdraws.com Pty Ltd, 3/55 Gawler Place, Adelaide SA 5000. Winner notified on the day of the draw.</p>
       <p><strong>Prize:</strong> One winner + one guest. $1,000 to spend at Foot Locker Chadstone with an exclusive 2-hour shopping experience with DJ Vasiljevic; 2 courtside seats with hospitality to South East Melbourne Phoenix vs New Zealand Breakers, Sunday 10 January 2027 at the State Basketball Centre, Wantirna South VIC; return domestic flights to Melbourne (where required) and 1 night's accommodation. Total prize value TBC.</p>
     </div>
   </div>
