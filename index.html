@@ -39,9 +39,9 @@
   .pill:focus-visible, .card:focus-visible, .m-slide:focus-visible, .modal button:focus-visible, .modal input:focus-visible, .dots button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 
   /* ---------- shared: headline + $1,000 box (sizes driven by --u = one Figma pixel) ---------- */
-  .headline { font-family: var(--display); font-style: italic; font-weight: 800; line-height: .787; text-transform: uppercase; }
+  .headline { font-family: var(--display); font-style: italic; font-weight: 800; line-height: .787; text-transform: uppercase; text-shadow: 0 4px 24px rgba(31,0,3,.45); }
   .headline span { display: block; white-space: nowrap; width: max-content; padding-right: .08em; }
-  .headline .grad { color: #e01e26; }
+  .headline .grad { color: #ffd200; }
   .prizebox { position: relative; background: #520008; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,210,0,.35), 0 12px 30px rgba(38,0,0,.35); }
   .prizebox .amount { font-family: var(--display); font-weight: 700; line-height: .85; color: var(--yellow); white-space: nowrap; width: max-content; }
   .prizebox .divider img { object-fit: fill; }
@@ -170,8 +170,8 @@
   .mob section { position: relative; background: var(--ink); }
 
   /* hero: content on top, key visual (one composite image) behind */
-  #m-hero { min-height: 991px; overflow: hidden; background: linear-gradient(180deg, #490300 0%, #4f0400 25%, #600400 45%, #790502 60%, #a8040c 82%, #bf050e 100%); }
-  .m-visual { left: 50%; top: -29px; width: 638px; height: 1272px; transform: translateX(-50%); overflow: hidden; pointer-events: none; }
+  #m-hero { min-height: 1031px; overflow: hidden; background: linear-gradient(180deg, #490300 0%, #4f0400 25%, #600400 45%, #790502 60%, #a8040c 82%, #bf050e 100%); }
+  .m-visual { left: 50%; top: 11px; width: 638px; height: 1272px; transform: translateX(-50%); overflow: hidden; pointer-events: none; }
   .m-visual img { position: absolute; left: -75.59%; top: .03%; width: 175.55%; height: 99.96%; max-width: none; }
   .m-content { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; padding: 59px 20px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; container-type: inline-size; }
   .m-content > * { --u: min(calc(100cqw / 350), 1.2px); } /* 1 Figma px at 390 wide, capped at 1.2× */
@@ -317,7 +317,7 @@
               <div class="abs secondary"><p>SHOPPING SPREE +<br />Exclusive NBL experience</p></div>
             </div>
           </div>
-          <p class="intro rise">Shop Foot Locker Chadstone with NBL star DJ Vasiljevic, catch the Phoenix live at John Cain Arena and fly to Melbourne for a weekend for two.</p>
+          <p class="intro rise">Win a weekend in Melbourne for two, including a $1,000 shopping spree at Foot Locker Chadstone with NBL star DJ Vasiljevic, tickets to watch the Phoenix vs Breakers live at John Cain Arena, plus flights and accommodation.</p>
           <div class="rise"><button class="pill pill--filled cta-hero" data-open="entry">Free to Enter Subscribe Now</button></div>
         </div>
       </section>
@@ -400,7 +400,7 @@
         <div class="abs divider"><img data-asset="mDivider" alt="" /></div>
         <div class="abs secondary"><p>SHOPPING SPREE +<br />Exclusive NBL experience</p></div>
       </div>
-      <p class="m-intro rise">Shop Foot Locker Chadstone with NBL star DJ Vasiljevic, catch the Phoenix live at John Cain Arena and fly to Melbourne for a weekend for two.</p>
+      <p class="m-intro rise">Win a weekend in Melbourne for two, including a $1,000 shopping spree at Foot Locker Chadstone with NBL star DJ Vasiljevic, tickets to watch the Phoenix vs Breakers live at John Cain Arena, plus flights and accommodation.</p>
       <button class="pill pill--filled m-cta rise" data-open="entry">Free to Enter Subscribe Now</button>
     </div>
   </section>
