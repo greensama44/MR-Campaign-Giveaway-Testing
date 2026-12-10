@@ -7,12 +7,13 @@
 <meta name="theme-color" content="#0d0405" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Krona+One&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   /* Dharma Gothic E is used when installed on the viewer's machine; Big Shoulders Display is the web fallback. */
   @font-face { font-family: "Dharma Display"; font-style: italic; font-weight: 800; src: local("Dharma Gothic E ExBold Italic"), local("DharmaGothicE-ExBoldItalic"); }
   @font-face { font-family: "Dharma Display"; font-style: normal; font-weight: 700; src: local("Dharma Gothic E Bold"), local("DharmaGothicE-Bold"); }
 
+  @font-face { font-family: "Geom Display"; font-weight: 700; src: local("Geom Graphic Bold"), local("GeomGraphic-Bold"), local("Geom Graphic"); }
   :root {
     --ink: #0d0405; --red: #e10600; --yellow: #ffd200;
     --display: "Dharma Display", "Big Shoulders Display", "Arial Narrow", sans-serif;
@@ -271,6 +272,107 @@
     .countdown b { font-size: 22px; }
   }
 
+
+  /* ============================ ENTRY POPUP (Figma: popup-entry form / Entry popup - mobile) ============================ */
+  .popup.modal { overflow-y: auto; padding: 24px; }
+  .popup .pop { position: relative; color: #f1f1f1; font-family: var(--body); transform: translateY(24px) scale(.98); transition: transform .35s var(--ease); }
+  .popup.is-open .pop { transform: none; }
+  .pop-geom { font-family: "Geom Display", "Krona One", var(--body); font-weight: 700; text-transform: uppercase; color: var(--red); white-space: nowrap; }
+  .pop-close { width: 44px; height: 44px; border-radius: 22px; background: #fff; display: grid; place-items: center; flex: none; transition: transform .2s var(--ease); }
+  .pop-close:hover { transform: rotate(90deg); }
+  .chip { display: inline-flex; align-items: center; gap: 10px; background: var(--yellow); border: 1px solid rgba(255,255,255,.2); border-radius: 39px; padding: 10px 16px; color: #0d0405; font-size: 13px; white-space: nowrap; }
+  .chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); flex: none; }
+  .chip b { font-weight: 600; }
+  /* fields */
+  .pf { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .pf > span { font-size: 12px; font-weight: 500; color: #f1f1f1; }
+  .pf input, .pf select { height: 52px; width: 100%; background: transparent; border: 0; border-bottom: 1px solid #f1f1f1; border-radius: 0; color: #fff; font: 500 16px var(--body); padding: 14px 0 6px; outline: none; transition: border-color .2s; -webkit-appearance: none; appearance: none; }
+  .pf select { cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f1f1f1' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 2px center; }
+  .pf select option { color: #0d0405; }
+  .pf select:invalid { color: rgba(255,255,255,.45); }
+  .pf input:focus, .pf select:focus { border-bottom-color: var(--yellow); }
+  .pf small { display: none; color: #ff8a80; font-size: 11px; margin-top: 4px; }
+  .pf.err input, .pf.err select { border-bottom-color: #ff5a4f; }
+  .pf.err small { display: block; }
+  .pop-q { font-size: 12px; font-weight: 500; color: #f1f1f1; }
+  .opts { display: grid; }
+  .opt { display: flex; align-items: center; padding: 10px; border: .6px solid #f1f1f1; color: #f1f1f1; font: 500 12px var(--body); text-align: left; white-space: pre; transition: background-color .2s, border-color .2s; }
+  .opt:hover { border-color: #fff; background: rgba(255,255,255,.06); }
+  .opt[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #f7f8fb; }
+  .opts-err { display: none; color: #ff8a80; font-size: 11px; }
+  .opts-wrap.err .opts-err { display: block; }
+  .opts-wrap.err .opt { border-color: #ff5a4f; }
+  .consent { display: flex; gap: 8px; align-items: flex-start; font-size: 10px; line-height: normal; color: #f1f1f1; cursor: pointer; }
+  .consent input { -webkit-appearance: none; appearance: none; width: 14px; height: 14px; border: 1px solid #f1f1f1; flex: none; margin: 0; display: grid; place-items: center; cursor: pointer; }
+  .consent input:checked { background: var(--red); border-color: var(--red); }
+  .consent input:checked::after { content: ""; width: 7px; height: 4px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg) translate(1px,-1px); }
+  .consent a { color: #f1f1f1; font-weight: 700; }
+  .consent.err { color: #ff8a80; } .consent.err input { border-color: #ff5a4f; }
+  .pop-submit { width: 100%; background: var(--red); color: #fff; font: 700 16px/1.772 var(--body); text-transform: uppercase; padding: 16px 39px; transition: background-color .2s, transform .2s; }
+  .pop-submit:hover { background: #c40500; }
+  .pop-submit[disabled] { opacity: .7; pointer-events: none; }
+  .pop-done { display: none; flex-direction: column; gap: 16px; align-items: flex-start; }
+  .pop.is-done .pop-done { display: flex; }
+  .pop.is-done form, .pop.is-done .pop-title { display: none; }
+  .pop-done p { font-size: 16px; line-height: 1.5; color: #f1f1f1; }
+  .pop-done .tick { width: 64px; height: 64px; border-radius: 50%; background: var(--red); display: grid; place-items: center; box-shadow: 0 0 0 10px rgba(225,6,0,.18); margin-bottom: 6px; }
+  .pop-done .pill { padding: 14px 28px; font-weight: 600; }
+  .pop-demo { font-size: 10px; color: rgba(255,255,255,.4); }
+
+  /* desktop popup: 1040 × 832, scales down to fit short screens */
+  .pop-d { width: 1040px; height: 832px; border-radius: 28px; overflow: hidden; background: #15100b; display: flex; box-shadow: 0 40px 100px rgba(0,0,0,.6); }
+  .pop-d-wrap { width: calc(1040px * var(--ps, 1)); height: calc(832px * var(--ps, 1)); }
+  .pop-d-wrap .pop-d { transform-origin: 0 0; scale: var(--ps, 1); }
+  .pop-d-art { position: relative; width: 440px; height: 832px; overflow: hidden; flex: none; }
+  .pop-d-art .art { position: absolute; left: 50%; top: -605px; width: 862px; height: 1720px; transform: translateX(-50%); overflow: hidden; }
+  .pop-d-art .art img { position: absolute; left: -75.59%; top: .03%; width: 175.55%; height: 99.96%; max-width: none; }
+  .pop-d-art .brand { position: absolute; left: 0; top: 79px; width: 440px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .pop-d-art .logos { position: relative; width: 161px; height: 40.424px; }
+  .pop-d-art .headline { text-align: center; line-height: .887; font-size: 54px; text-shadow: 0 4px 24px rgba(31,0,3,.45); }
+  .pop-d-art .headline span { margin: 0 auto; padding-right: 0; }
+  .pop-d-art .headline .grad { font-size: 43px; }
+  .pop-d-art .chip { position: absolute; left: 36px; top: 758px; }
+  .pop-d-form { width: 600px; height: 832px; background: #0d0405; padding: 36px 44px 40px; display: flex; flex-direction: column; justify-content: center; gap: 18px; overflow: hidden; }
+  .pop-d-form .hdr { display: flex; justify-content: flex-end; }
+  .pop-d-form .pop-title { display: flex; flex-direction: column; gap: 8px; }
+  .pop-d-form .pop-title h3 { font-size: 36px; line-height: 1; letter-spacing: -1.08px; }
+  .pop-d-form .pop-title p { font-size: 16px; line-height: 1.5; }
+  .pop-d-form form { display: flex; flex-direction: column; gap: 17px; }
+  .pop-d-form .grid6 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; row-gap: 17px; }
+  .pop-d-form .opts-wrap { display: flex; flex-direction: column; gap: 12px; }
+  .pop-d-form .opts { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); column-gap: 18px; row-gap: 11px; height: 160px; }
+  .pop-d-form .pop-done h3 { font-size: 36px; letter-spacing: -1.08px; }
+
+  /* mobile popup: 369px card, header image + stacked form, scrolls */
+  .pop-m { display: none; width: min(369px, 100%); background: #000; border: 1px solid rgba(245,199,107,.22); border-radius: 24px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+  .pop-m-head { position: relative; height: 232px; overflow: hidden; }
+  .pop-m-head .lay { position: absolute; overflow: hidden; }
+  .pop-m-head .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,13,13,0) 30%, rgba(10,13,13,.88)); }
+  .pop-m-head .pop-close { position: absolute; right: 12px; top: 12px; width: 40px; height: 40px; border-radius: 20px; }
+  .pop-m-head .logos { position: absolute; left: 19.27px; top: calc(50% - 21.36px - 8.64px); width: 68.8px; height: 17.275px; }
+  .pop-m-head .title { position: absolute; left: 19px; top: calc(50% + 12.69px - 16.86px); width: 158.826px; height: 33.726px; }
+  .pop-m-head .chip { position: absolute; left: 50%; top: 179px; transform: translateX(-50%); gap: 9.458px; padding: 9.458px 15.133px; font-size: 12.295px; color: #000; }
+  .pop-m-head .chip .dot { width: 7.566px; height: 7.566px; }
+  .pop-m-body { padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 34px; }
+  .pop-m .pop-title { display: flex; flex-direction: column; gap: 5px; }
+  .pop-m .pop-title h3 { font-size: 28px; line-height: 1.1; }
+  .pop-m .pop-title p { font-size: 10px; line-height: 1.5; color: #fff; }
+  .pop-m form { display: flex; flex-direction: column; gap: 30px; }
+  .pop-m .stack6 { display: flex; flex-direction: column; gap: 17px; }
+  .pop-m .pf { gap: 0; } .pop-m .pf > span { margin-bottom: -10px; }
+  .pop-m .opts-wrap { display: flex; flex-direction: column; gap: 17px; }
+  .pop-m .pop-q { max-width: 260px; }
+  .pop-m .opts { grid-template-columns: 1fr; gap: 10px; }
+  .pop-m .opt { min-height: 49px; }
+  .pop-m .bottom { display: flex; flex-direction: column; gap: 26px; }
+  .pop-m .pop-submit { padding: 12px 39px; }
+  .pop-m .pop-done h3 { font-size: 28px; }
+  @media (max-width: 899px) {
+    .pop-d-wrap { display: none; }
+    .pop-m { display: block; }
+    .popup.modal { padding: 12px; place-items: start center; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
     .rise, .reveal, .desk .fan .card-wrap { opacity: 1 !important; transform: none !important; translate: none !important; }
@@ -461,33 +563,95 @@
 
 </main>
 
-<!-- ============================ ENTRY MODAL ============================ -->
-<div class="modal" id="entry" role="dialog" aria-modal="true" aria-labelledby="entry-title">
-  <div class="panel">
-    <button class="close" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
-    <span class="eyebrow">10–11 January 2027 · Melbourne</span>
-    <h3 id="entry-title">Enter to win</h3>
-    <p class="lead">Subscribe to Mega Rewards for free and you're in the draw for the ultimate basketball getaway.</p>
-    <div class="countdown" aria-label="Time until entries close">
-      <div><b id="cd-d">00</b><span>Days</span></div><div><b id="cd-h">00</b><span>Hours</span></div><div><b id="cd-m">00</b><span>Mins</span></div><div><b id="cd-s">00</b><span>Secs</span></div>
-    </div>
-    <form id="entry-form" novalidate>
-      <div class="two">
-        <label class="f">First name<input name="first" autocomplete="given-name" required /><small>Please enter your first name</small></label>
-        <label class="f">Last name<input name="last" autocomplete="family-name" required /><small>Please enter your last name</small></label>
+<!-- ============================ ENTRY POPUP (opens on load) ============================ -->
+<div class="modal popup" id="entry" role="dialog" aria-modal="true" aria-label="Enter the giveaway">
+  <!-- desktop -->
+  <div class="pop-d-wrap">
+    <div class="pop pop-d">
+      <div class="pop-d-art">
+        <div class="art"><img data-asset="popArt" alt="DJ Vasiljevic in a shopping cart with John Cain Arena and a plane" /></div>
+        <div class="brand">
+          <div class="logos" aria-label="Mega Rewards × NBL">
+            <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:71.693px; height:40.424px; object-fit:cover;" />
+            <img class="abs" data-asset="dLogoX" alt="" style="left:78.76px; top:16.73px; width:6.97px; height:6.97px;" />
+            <img class="abs" data-asset="dLogoNbl" alt="NBL" style="left:92px; top:0; width:69px; height:40.424px;" />
+          </div>
+          <h2 class="headline"><span>Win the ultimate</span><span class="grad">Basketball getaway for two</span></h2>
+        </div>
+        <div class="chip"><span class="dot"></span>Draw on <b class="draw-date"></b></div>
       </div>
-      <label class="f">Email<input name="email" type="email" autocomplete="email" inputmode="email" required /><small>Please enter a valid email</small></label>
-      <label class="f">Mobile<input name="mobile" type="tel" autocomplete="tel" inputmode="tel" required /><small>Please enter a valid Australian mobile number</small></label>
-      <label class="check" id="agree-wrap"><input type="checkbox" name="agree" /> <span>I agree to subscribe to Mega Rewards and accept the <a href="#" data-open="tcs">terms &amp; conditions</a>.</span></label>
-      <button class="pill pill--filled submit" type="submit">Free to Enter Subscribe Now</button>
-    </form>
-    <div class="success" aria-live="polite">
-      <div class="tick"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
-      <h3>You're in!</h3>
-      <p class="lead">Thanks <span id="who"></span>, your entry is confirmed. The winner is drawn on 4 January 2027. Good luck!</p>
-      <button class="pill pill--outline" data-close style="margin-top:24px; padding:14px 28px; font-weight:600;">Back to the page</button>
+      <div class="pop-d-form">
+        <div class="hdr"><button class="pop-close" data-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d0405" stroke-width="2.6" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+        <div class="pop-title"><h3 class="pop-geom">Enter Giveaway</h3><p>Your MEGA moment starts here.</p></div>
+        <form class="entry-form" novalidate>
+            <div class="grid6">
+          <label class="pf"><span>First Name</span><input name="first" autocomplete="given-name" required /><small>Please enter your first name</small></label>
+          <label class="pf"><span>Last Name</span><input name="last" autocomplete="family-name" required /><small>Please enter your last name</small></label>
+          <label class="pf"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required /><small>Please enter a valid Australian mobile</small></label>
+          <label class="pf"><span>Email</span><input name="email" type="email" inputmode="email" autocomplete="email" required /><small>Please enter a valid email</small></label>
+          <label class="pf"><span>Suburb</span><input name="suburb" autocomplete="address-level2" required /><small>Please enter your suburb</small></label>
+          <label class="pf"><span>State</span><select name="state" autocomplete="address-level1" required><option value="" disabled selected hidden>Select</option><option>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option></select><small>Please choose your state</small></label>
+            </div>
+            <div class="opts-wrap">
+              <span class="pop-q">Partner Offerings You're Interested In (Select all that apply) *</span>
+              <div class="opts" role="group" aria-label="Partner offerings"><button type="button" class="opt" aria-pressed="false" data-v="Tech &amp; Services">Tech &amp; Services</button><button type="button" class="opt" aria-pressed="false" data-v="Finance  &amp; Rewards">Finance  &amp; Rewards</button><button type="button" class="opt" aria-pressed="false" data-v="Travel">Travel</button><button type="button" class="opt" aria-pressed="false" data-v="Entertainment &amp; Experience">Entertainment &amp; Experience</button><button type="button" class="opt" aria-pressed="false" data-v="Everyday Essentials">Everyday Essentials</button><button type="button" class="opt" aria-pressed="false" data-v="Shopping &amp; Lifestyle">Shopping &amp; Lifestyle</button></div>
+              <span class="opts-err">Please select at least one</span>
+            </div>
+            <label class="consent"><input type="checkbox" name="agree" /><span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="#" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+            <button class="pop-submit" type="submit">Free to subscribe</button>
+          </form>
+        <div class="pop-done" aria-live="polite">
+            <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h3 class="pop-geom">You're in!</h3>
+            <p>Thanks <span class="who"></span>, you're now a Mega Rewards subscriber and in the draw for the Ultimate Basketball Getaway for two. The winner is drawn on <span class="draw-date"></span>. Good luck!</p>
+            <button class="pill pill--filled" data-close>Back to the giveaway</button>
+          </div>
+      </div>
     </div>
-    <p class="demo-note">Prototype: entries are not sent anywhere.</p>
+  </div>
+  <!-- mobile -->
+  <div class="pop pop-m">
+    <div class="pop-m-head">
+      <div class="lay" style="left:-72.04px; top:-46.44px; width:484.066px; height:337.348px;"><img class="cover" data-asset="popM1" alt="" /></div>
+      <div class="lay" style="left:-76.87px; top:-37.3px; width:530.01px; height:335.572px;"><img data-asset="popM2" alt="" style="position:absolute; left:-0.02%; top:0; width:100%; height:100%;" /></div>
+      <div class="lay" style="left:-157.59px; top:-67px; width:593.723px; height:354.102px;"><img data-asset="popM3" alt="DJ Vasiljevic in a shopping cart with John Cain Arena and a plane" style="position:absolute; left:0.01%; top:0.03%; width:99.97%; height:99.97%;" /></div>
+      <div class="lay" style="left:-75.09px; top:-9.63px; width:279.22px; height:253.836px; background:linear-gradient(90deg, rgba(89,0,0,.55), rgba(89,0,0,0));"></div>
+      <div class="shade"></div>
+      <div class="logos" aria-label="Mega Rewards × NBL">
+        <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:30.637px; height:17.275px; object-fit:cover;" />
+        <img class="abs" data-asset="dLogoX" alt="" style="left:33.66px; top:7.15px; width:2.978px; height:2.978px;" />
+        <img class="abs" data-asset="dLogoNbl" alt="NBL" style="left:39.32px; top:0; width:29.487px; height:17.275px;" />
+      </div>
+      <img class="title" data-asset="popMTitle" alt="Win the ultimate basketball getaway for two" />
+      <button class="pop-close" data-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d0405" stroke-width="2.6" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div class="chip"><span class="dot"></span>Draw on <b class="draw-date"></b></div>
+    </div>
+    <div class="pop-m-body">
+      <div class="pop-title"><h3 class="pop-geom">Enter giveaway</h3><p>Your MEGA moment starts here.</p></div>
+      <form class="entry-form" novalidate>
+            <div class="stack6">
+          <label class="pf"><span>First Name</span><input name="first" autocomplete="given-name" required /><small>Please enter your first name</small></label>
+          <label class="pf"><span>Last Name</span><input name="last" autocomplete="family-name" required /><small>Please enter your last name</small></label>
+          <label class="pf"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required /><small>Please enter a valid Australian mobile</small></label>
+          <label class="pf"><span>Email</span><input name="email" type="email" inputmode="email" autocomplete="email" required /><small>Please enter a valid email</small></label>
+          <label class="pf"><span>Suburb</span><input name="suburb" autocomplete="address-level2" required /><small>Please enter your suburb</small></label>
+          <label class="pf"><span>State</span><select name="state" autocomplete="address-level1" required><option value="" disabled selected hidden>Select</option><option>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option></select><small>Please choose your state</small></label>
+            </div>
+            <div class="opts-wrap">
+              <span class="pop-q">Partner Offerings You're Interested In (Select all that apply) *</span>
+              <div class="opts" role="group" aria-label="Partner offerings"><button type="button" class="opt" aria-pressed="false" data-v="Tech &amp; Services">Tech &amp; Services</button><button type="button" class="opt" aria-pressed="false" data-v="Finance  &amp; Rewards">Finance  &amp; Rewards</button><button type="button" class="opt" aria-pressed="false" data-v="Travel">Travel</button><button type="button" class="opt" aria-pressed="false" data-v="Entertainment &amp; Experience">Entertainment &amp; Experience</button><button type="button" class="opt" aria-pressed="false" data-v="Everyday Essentials">Everyday Essentials</button><button type="button" class="opt" aria-pressed="false" data-v="Shopping &amp; Lifestyle">Shopping &amp; Lifestyle</button></div>
+              <span class="opts-err">Please select at least one</span>
+            </div>
+            <div class="bottom"><label class="consent"><input type="checkbox" name="agree" /><span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="#" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+            <button class="pop-submit" type="submit">Free to subscribe</button></div>
+          </form>
+      <div class="pop-done" aria-live="polite">
+            <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h3 class="pop-geom">You're in!</h3>
+            <p>Thanks <span class="who"></span>, you're now a Mega Rewards subscriber and in the draw for the Ultimate Basketball Getaway for two. The winner is drawn on <span class="draw-date"></span>. Good luck!</p>
+            <button class="pill pill--filled" data-close>Back to the giveaway</button>
+          </div>
+    </div>
   </div>
 </div>
 
@@ -531,6 +695,12 @@ const ASSETS = {
   cardMelb:      "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/d3de2.png",
   cardArenaFill: "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/0ad79.png",
   cardArena:     "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/17e80.png",
+  // entry popup
+  popArt:    "https://www.figma.com/api/mcp/asset/f22a56a4-2172-4102-a824-03a01d14ad8b/bf7d2cd936e39b2a.png",
+  popM1:     "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/3ff480380d91491c.png",
+  popM2:     "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/08d6f4479d00f350.png",
+  popM3:     "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/6bb9b15831a87f21.png",
+  popMTitle: "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/b7b65c33ebad83f3.svg",
   // details background (shared)
   detailsBg: "https://www.figma.com/api/mcp/asset/cbb2bce1-aff1-4e84-b936-374ed6ee4b98/95021.png"
 };
@@ -561,6 +731,8 @@ function fitAll() {
   document.querySelectorAll(".desk .headline span").forEach(el => fitText(el, 800));
   fitText(document.querySelector(".desk .amount"), 158);
   fitText(document.querySelector(".desk .secondary p"), 290);
+  document.querySelectorAll(".pop-d-art .headline span").forEach(el => fitText(el, 400));
+  document.querySelectorAll(".pop-geom").forEach(el => { const box = el.parentElement; if (box && box.clientWidth) fitText(el, box.clientWidth); });
   const mc = document.querySelector(".m-content");
   if (mc && mc.offsetParent) {
     const w = mc.clientWidth - 40, u = Math.min(w / 350, 1.2); // same cap as the CSS --u
@@ -639,8 +811,8 @@ let lastFocus = null;
 function openModal(id) {
   document.querySelectorAll(".modal.is-open").forEach(m => m.classList.remove("is-open"));
   const m = document.getElementById(id); lastFocus = document.activeElement;
-  m.classList.add("is-open"); document.body.style.overflow = "hidden";
-  setTimeout(() => (m.querySelector("input") || m.querySelector(".close")).focus({ preventScroll: true }), 50);
+  m.classList.add("is-open"); document.body.style.overflow = "hidden"; requestAnimationFrame(fitAll);
+  setTimeout(() => { const t = [...m.querySelectorAll(".pop-close, .close, input")].find(x => x.offsetParent); t && t.focus({ preventScroll: true, focusVisible: false }); }, 50);
 }
 function closeModal() {
   document.querySelectorAll(".modal.is-open").forEach(m => m.classList.remove("is-open"));
@@ -661,41 +833,56 @@ document.addEventListener("keydown", e => {
   }
 });
 
-/* ---------- countdown to entries close (3 Jan 2027, 11:59pm AEDT placeholder) ---------- */
-const closeAt = new Date("2027-01-03T23:59:00+11:00").getTime();
-const pad = n => String(n).padStart(2, "0");
-function tick() {
-  let s = Math.max(0, Math.floor((closeAt - Date.now()) / 1000));
-  const d = Math.floor(s / 86400); s %= 86400; const h = Math.floor(s / 3600); s %= 3600; const m = Math.floor(s / 60); s %= 60;
-  document.getElementById("cd-d").textContent = pad(d); document.getElementById("cd-h").textContent = pad(h);
-  document.getElementById("cd-m").textContent = pad(m); document.getElementById("cd-s").textContent = pad(s);
-}
-tick(); setInterval(tick, 1000);
+/* ---------- entry popup ---------- */
+const DRAW_DATE = "Monday, 4th January 2027"; // shown in the popup chip and success message
+document.querySelectorAll(".draw-date").forEach(el => el.textContent = DRAW_DATE);
 
-/* ---------- entry form validation ---------- */
-const form = document.getElementById("entry-form");
+// desktop popup scales down to fit shorter screens
+function fitPopup() {
+  const ps = Math.min(1, (window.innerHeight - 48) / 832, (window.innerWidth - 48) / 1040);
+  root.style.setProperty("--ps", Math.max(.55, ps));
+}
+fitPopup(); addEventListener("resize", fitPopup);
+
+// partner offering toggles
+document.querySelectorAll(".opt").forEach(o => o.addEventListener("click", () => {
+  o.setAttribute("aria-pressed", o.getAttribute("aria-pressed") === "true" ? "false" : "true");
+  o.closest(".opts-wrap").classList.remove("err");
+}));
+
 const rules = {
   first: v => v.trim().length > 0, last: v => v.trim().length > 0,
+  phone: v => /^(\+?61|0)4\d{8}$/.test(v.replace(/[\s()-]/g, "")),
   email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
-  mobile: v => /^(\+?61|0)4\d{8}$/.test(v.replace(/[\s-]/g, ""))
+  suburb: v => v.trim().length > 1, state: v => !!v
 };
-form.addEventListener("input", e => { const l = e.target.closest("label.f"); if (l) l.classList.remove("err"); if (e.target.name === "agree") document.getElementById("agree-wrap").classList.remove("err"); });
-form.addEventListener("submit", e => {
-  e.preventDefault(); let ok = true, firstBad = null;
-  for (const [name, test] of Object.entries(rules)) { const input = form.elements[name], bad = !test(input.value); input.closest("label").classList.toggle("err", bad); if (bad) { ok = false; firstBad ||= input; } }
-  const agree = form.elements.agree; document.getElementById("agree-wrap").classList.toggle("err", !agree.checked);
-  if (!agree.checked) { ok = false; firstBad ||= agree; }
-  if (!ok) { firstBad.focus(); return; }
-  const btn = form.querySelector(".submit"); btn.disabled = true; btn.textContent = "Entering…";
-  setTimeout(() => {
-    document.getElementById("who").textContent = form.elements.first.value.trim();
-    document.querySelector("#entry .panel").classList.add("is-done");
-    btn.disabled = false; btn.textContent = "Free to Enter Subscribe Now";
-  }, 900);
+document.querySelectorAll(".entry-form").forEach(form => {
+  form.addEventListener("input", e => { const l = e.target.closest(".pf"); if (l) l.classList.remove("err"); if (e.target.name === "agree") e.target.closest(".consent").classList.remove("err"); });
+  form.addEventListener("change", e => { const l = e.target.closest(".pf"); if (l) l.classList.remove("err"); });
+  form.addEventListener("submit", e => {
+    e.preventDefault(); let firstBad = null;
+    for (const [name, test] of Object.entries(rules)) { const el = form.elements[name], bad = !test(el.value); el.closest(".pf").classList.toggle("err", bad); if (bad) firstBad ||= el; }
+    const picks = [...form.querySelectorAll('.opt[aria-pressed="true"]')].map(o => o.dataset.v);
+    const ow = form.querySelector(".opts-wrap"); ow.classList.toggle("err", !picks.length); if (!picks.length) firstBad ||= form.querySelector(".opt");
+    const agree = form.elements.agree; agree.closest(".consent").classList.toggle("err", !agree.checked); if (!agree.checked) firstBad ||= agree;
+    if (firstBad) { firstBad.focus(); return; }
+    const btn = form.querySelector(".pop-submit"); btn.disabled = true; btn.textContent = "Subscribing…";
+    // TODO: send to the Mega Rewards subscription endpoint here (fields + picks)
+    setTimeout(() => {
+      const pop = form.closest(".pop"); pop.querySelector(".who").textContent = form.elements.first.value.trim();
+      pop.classList.add("is-done"); btn.disabled = false; btn.textContent = "Free to subscribe";
+    }, 900);
+  });
 });
 document.getElementById("entry").addEventListener("transitionend", e => {
-  if (e.target.id === "entry" && !e.target.classList.contains("is-open")) { form.reset(); e.target.querySelector(".panel").classList.remove("is-done"); }
+  if (e.target.id === "entry" && !e.target.classList.contains("is-open")) {
+    document.querySelectorAll("#entry .pop").forEach(p => p.classList.remove("is-done"));
+    document.querySelectorAll(".entry-form").forEach(f => { f.reset(); f.querySelectorAll(".opt").forEach(o => o.setAttribute("aria-pressed", "false")); f.querySelectorAll(".err").forEach(x => x.classList.remove("err")); });
+  }
 });
+
+// show the entry popup first, as soon as the page opens
+addEventListener("load", () => setTimeout(() => openModal("entry"), 350));
 </script>
 </body>
 </html>
