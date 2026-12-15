@@ -172,8 +172,8 @@
 
   /* hero: content on top, key visual (one composite image) behind */
   #m-hero { min-height: 1031px; overflow: hidden; background: linear-gradient(180deg, #490300 0%, #4f0400 25%, #600400 45%, #790502 60%, #a8040c 82%, #bf050e 100%); }
-  .m-visual { left: 50%; top: 11px; width: 638px; height: 1272px; transform: translateX(-50%); overflow: hidden; pointer-events: none; }
-  .m-visual img { position: absolute; left: -75.59%; top: .03%; width: 175.55%; height: 99.96%; max-width: none; }
+  .m-visual { left: calc(50% - 295px); top: -35px; width: 594px; height: 1367px; overflow: hidden; pointer-events: none; }
+  .m-visual img { position: absolute; left: -78.93%; top: .02%; width: 178.88%; height: 99.96%; max-width: none; }
   .m-content { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; padding: 59px 20px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; container-type: inline-size; }
   .m-content > * { --u: min(calc(100cqw / 350), 1.2px); } /* 1 Figma px at 390 wide, capped at 1.2× */
   .m-logos { position: relative; width: 166.32px; height: 41.76px; }
@@ -324,8 +324,8 @@
   .pop-d-wrap { width: calc(1040px * var(--ps, 1)); height: calc(832px * var(--ps, 1)); }
   .pop-d-wrap .pop-d { transform-origin: 0 0; scale: var(--ps, 1); }
   .pop-d-art { position: relative; width: 440px; height: 832px; overflow: hidden; flex: none; }
-  .pop-d-art .art { position: absolute; left: 50%; top: -605px; width: 862px; height: 1720px; transform: translateX(-50%); overflow: hidden; }
-  .pop-d-art .art img { position: absolute; left: -75.59%; top: .03%; width: 175.55%; height: 99.96%; max-width: none; }
+  .pop-d-art .art { position: absolute; left: -211px; top: -781px; width: 862px; height: 1984px; overflow: hidden; }
+  .pop-d-art .art img { position: absolute; left: -78.93%; top: .02%; width: 178.88%; height: 99.96%; max-width: none; }
   .pop-d-art .brand { position: absolute; left: 0; top: 79px; width: 440px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
   .pop-d-art .logos { position: relative; width: 161px; height: 40.424px; }
   .pop-d-art .headline { text-align: center; line-height: .887; font-size: 54px; text-shadow: 0 4px 24px rgba(31,0,3,.45); }
@@ -393,14 +393,8 @@
 
       <section id="d-hero" class="hero" aria-label="Win the ultimate basketball getaway">
         <div class="abs hero-art">
-        <div class="abs layer" data-depth="10" style="left:12px; top:-145px; width:1907px; height:1329px;">
-          <img class="cover" data-asset="dHero1" alt="" />
-        </div>
-        <div class="abs layer" data-depth="20" style="left:-7px; top:-109px; width:2088px; height:1322px; overflow:hidden;">
-          <img data-asset="dHero2" alt="" style="position:absolute; left:-0.02%; top:0; width:100%; height:100%;" />
-        </div>
-        <div class="abs layer" data-depth="32" style="left:-325px; top:-226px; width:2339px; height:1395px; overflow:hidden;">
-          <img data-asset="dHero3" alt="DJ Vasiljevic in a shopping cart, with an NBL arena, a plane and the Melbourne skyline" style="position:absolute; left:0.01%; top:0.03%; width:99.97%; height:99.97%;" />
+        <div class="abs layer" data-depth="24" style="left:-295px; top:-203px; width:2292px; height:1366px; overflow:hidden;">
+          <img data-asset="dHeroKey" alt="DJ Vasiljevic in a shopping cart, with the State Basketball Centre, a plane and the Melbourne skyline" style="position:absolute; left:0; top:0.02%; width:99.97%; height:99.98%;" />
         </div>
         <div class="abs vignette"></div>
         </div>
@@ -419,7 +413,7 @@
               <div class="abs secondary"><p>SHOPPING SPREE +<br />Exclusive NBL experience</p></div>
             </div>
           </div>
-          <p class="intro rise">Win a weekend in Melbourne for two, including a $1,000 shopping spree at Foot Locker Chadstone with NBL star DJ Vasiljevic, courtside seats with hospitality to watch the Phoenix vs Breakers live at the State Basketball Centre, plus flights and accommodation.</p>
+          <p class="intro rise">Win a weekend in Melbourne for two, including a $1,000 shopping spree at Foot Locker Chadstone with NBL star DJ Vasiljevic, courtside seats with hospitality to watch the South East Melbourne Phoenix vs New Zealand Breakers live at the State Basketball Centre, plus flights and accommodation.</p>
           <div class="rise"><button class="pill pill--filled cta-hero" data-open="entry">Free to Enter Subscribe Now</button></div>
         </div>
       </section>
@@ -447,14 +441,15 @@
               <div class="abs" style="left:calc(50% - .33px); top:calc(50% + 1.38px); width:794.099px; height:495.738px; transform:translate(-50%,-50%) rotate(-0.18deg); overflow:hidden;">
                 <img class="photo" data-asset="cardArena" alt="Courtside NBL game night" style="position:absolute; left:-10.98%; top:0; width:110.98%; height:100%; max-width:none;" />
               </div>
+              <div class="abs" style="left:-132.79px; top:-20.57px; width:904.674px; height:512.479px; overflow:hidden;"><img class="photo" data-asset="cardSBC" alt="State Basketball Centre" style="position:absolute; left:50%; top:50%; width:901.726px; height:507.221px; transform:translate(-50%,-50%) rotate(0.33deg); object-fit:cover; max-width:none;" /></div>
               <div class="abs shade"></div><div class="abs label">Courtside · State Basketball Centre</div>
             </div>
           </div>
         </div>
         <h2 class="abs section-title">Three experiences.<br />One unforgettable weekend.</h2>
         <div class="abs details-row">
-          <div class="prize-col" data-prize="1"><div class="row"><span class="num">01</span><h3>The shopping experience</h3></div><p>$1,000 to spend at Foot Locker Chadstone</p><p>Exclusive 2-hour shop with DJ Vasiljevic</p><p>Photo, video &amp; autograph moments</p></div>
-          <div class="prize-col" data-prize="2"><div class="row"><span class="num">02</span><h3>Courtside NBL action</h3></div><p>2 courtside seats with hospitality</p><p>SE Melbourne Phoenix vs NZ Breakers</p><p>Sunday 10 January 2027</p><p>State Basketball Centre, Wantirna South VIC</p></div>
+          <div class="prize-col" data-prize="1"><div class="row"><span class="num">01</span><h3>The shopping experience</h3></div><p>$1,000 to spend at Foot Locker Chadstone</p><p>Exclusive 2-hour shop with DJ Vasiljevic</p><p>Photo and autograph opportunities</p></div>
+          <div class="prize-col" data-prize="2"><div class="row"><span class="num">02</span><h3>Courtside NBL action</h3></div><p>2 courtside seats with hospitality</p><p>South East Melbourne Phoenix vs New Zealand Breakers</p><p>Sunday 10 January 2027</p><p>State Basketball Centre, Wantirna South VIC</p></div>
           <div class="prize-col" data-prize="3"><div class="row"><span class="num">03</span><h3>The Melbourne getaway</h3></div><p>Return domestic flights (where required)</p><p>1 night's accommodation</p><p>For the winner + one guest</p></div>
         </div>
         <button class="abs pill pill--filled cta-prizes" data-open="entry">Free to Enter Subscribe Now</button>
@@ -466,10 +461,10 @@
         <div class="abs d-content">
           <div class="d-copy reveal"><h2>Don't miss the draw.</h2><p>Entry is free for Mega Rewards subscribers. Here's everything you need to know before entries close.</p></div>
           <div class="tiles reveal">
-            <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">One (1) winner</span></div>
-            <div class="tile"><span class="k">Entries close</span><span class="v">SUN 3RD JAN 2027</span><span class="s">9:00am ACDT</span></div>
-            <div class="tile"><span class="k">Winner drawn</span><span class="v">MON 4TH JAN 2027</span><span class="s">10:00am ACDT</span></div>
-            <div class="tile"><span class="k">Draw location</span><span class="v">RANDOMDRAWS</span><span class="s">Randomdraws.com Pty Ltd<br />3/55 Gawler Place, Adelaide SA 5000</span></div>
+            <div class="tile"><span class="k">Total prize value</span><span class="v">$2,995</span><span class="s">One (1) winner</span></div>
+            <div class="tile"><span class="k">Entries close</span><span class="v">Sun, 3 Jan 2027</span><span class="s">11:59pm ACDT</span></div>
+            <div class="tile"><span class="k">Winner drawn</span><span class="v">Mon, 4 Jan 2027</span><span class="s">10:00am ACDT</span></div>
+            <div class="tile"><span class="k">Draw location</span><span class="v">RANDOMDRAWS</span><span class="s">Mega Rewards Pty Ltd, 3/55 Gawler Place, Adelaide, SA 5000</span></div>
           </div>
           <div class="d-ctas reveal">
             <button class="pill pill--filled" data-open="entry">Free to Enter Subscribe Now</button>
@@ -488,7 +483,7 @@
 <main class="mob">
 
   <section id="m-hero" class="hero" aria-label="Win the ultimate basketball getaway">
-    <div class="abs m-visual"><img data-asset="mHero" alt="DJ Vasiljevic in a shopping cart, with an NBL arena, a plane and the Melbourne skyline" /></div>
+    <div class="abs m-visual"><img data-asset="mHero" alt="DJ Vasiljevic in a shopping cart, with the State Basketball Centre, a plane and the Melbourne skyline" /></div>
     <div class="m-content">
       <div class="m-logos rise" aria-label="Mega Rewards × NBL">
         <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:74.88px; height:41.76px; object-fit:cover;" />
@@ -502,7 +497,7 @@
         <div class="abs divider"><img data-asset="mDivider" alt="" /></div>
         <div class="abs secondary"><p>SHOPPING SPREE +<br />Exclusive NBL experience</p></div>
       </div>
-      <p class="m-intro rise">Win a weekend in Melbourne for two, including a $1,000 shopping spree at Foot Locker Chadstone with NBL star DJ Vasiljevic, courtside seats with hospitality to watch the Phoenix vs Breakers live at the State Basketball Centre, plus flights and accommodation.</p>
+      <p class="m-intro rise">Win a weekend in Melbourne for two, including a $1,000 shopping spree at Foot Locker Chadstone with NBL star DJ Vasiljevic, courtside seats with hospitality to watch the South East Melbourne Phoenix vs New Zealand Breakers live at the State Basketball Centre, plus flights and accommodation.</p>
       <button class="pill pill--filled m-cta rise" data-open="entry">Free to Enter Subscribe Now</button>
     </div>
   </section>
@@ -520,6 +515,7 @@
         <div class="cardbody">
           <img class="abs cover" data-asset="cardArenaFill" alt="" style="inset:0;" />
           <div class="abs" style="left:calc(50% - .33px); top:calc(50% + 1.38px); width:794.099px; height:495.738px; transform:translate(-50%,-50%) rotate(0.18deg); overflow:hidden;"><img class="photo" data-asset="cardArena" alt="Courtside NBL game night" style="position:absolute; left:-10.98%; top:0; width:110.98%; height:100%; max-width:none;" /></div>
+          <div class="abs" style="left:-191.1px; top:-15.8px; width:913.3px; height:514px; overflow:hidden;"><img class="photo" data-asset="cardSBC" alt="State Basketball Centre" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; max-width:none;" /></div>
           <div class="abs shade"></div><div class="abs label">Courtside · State Basketball Centre</div>
         </div>
       </div>
@@ -537,8 +533,8 @@
     </div>
     <h2 class="m-title">Three experiences.<br />One unforgettable weekend.</h2>
     <div class="m-list">
-      <div class="prize-col" data-prize="1"><div class="row"><span class="num">01</span><h3>The shopping experience</h3></div><p>$1,000 to spend at Foot Locker Chadstone</p><p>Exclusive 2-hour shop with DJ Vasiljevic</p><p>Photo, video &amp; autograph moments</p></div>
-      <div class="prize-col" data-prize="2"><div class="row"><span class="num">02</span><h3>Courtside NBL action</h3></div><p>2 courtside seats with hospitality</p><p>SE Melbourne Phoenix vs NZ Breakers</p><p>Sunday 10 January 2027</p><p>State Basketball Centre, Wantirna South VIC</p></div>
+      <div class="prize-col" data-prize="1"><div class="row"><span class="num">01</span><h3>The shopping experience</h3></div><p>$1,000 to spend at Foot Locker Chadstone</p><p>Exclusive 2-hour shop with DJ Vasiljevic</p><p>Photo and autograph opportunities</p></div>
+      <div class="prize-col" data-prize="2"><div class="row"><span class="num">02</span><h3>Courtside NBL action</h3></div><p>2 courtside seats with hospitality</p><p>South East Melbourne Phoenix vs New Zealand Breakers</p><p>Sunday 10 January 2027</p><p>State Basketball Centre, Wantirna South VIC</p></div>
       <div class="prize-col" data-prize="3"><div class="row"><span class="num">03</span><h3>The Melbourne getaway</h3></div><p>Return domestic flights (where required)</p><p>1 night's accommodation</p><p>For the winner + one guest</p></div>
     </div>
     <div class="m-ctawrap"><button class="pill pill--filled m-cta" data-open="entry">Free to Enter Subscribe Now</button></div>
@@ -550,10 +546,10 @@
     <h2 class="reveal">Don't miss<br />the draw.</h2>
     <p class="lead reveal">Entry is free for Mega Rewards subscribers. Here's everything you need to know before entries close.</p>
     <div class="m-tiles reveal">
-      <div class="tile"><span class="k">Total prize value</span><span class="v">$X,XXX</span><span class="s">One (1) winner</span></div>
-      <div class="tile"><span class="k">Entries close</span><span class="v">SUN 3RD JAN 2027</span><span class="s">9:00am ACDT</span></div>
-      <div class="tile"><span class="k">Winner drawn</span><span class="v">MON 4TH JAN 2027</span><span class="s">10:00am ACDT</span></div>
-      <div class="tile"><span class="k">Draw location</span><span class="v">RANDOMDRAWS</span><span class="s">Randomdraws.com Pty Ltd<br />3/55 Gawler Place, Adelaide SA 5000</span></div>
+      <div class="tile"><span class="k">Total prize value</span><span class="v">$2,995</span><span class="s">One (1) winner</span></div>
+      <div class="tile"><span class="k">Entries close</span><span class="v">Sun, 3 Jan 2027</span><span class="s">11:59pm ACDT</span></div>
+      <div class="tile"><span class="k">Winner drawn</span><span class="v">Mon, 4 Jan 2027</span><span class="s">10:00am ACDT</span></div>
+      <div class="tile"><span class="k">Draw location</span><span class="v">RANDOMDRAWS</span><span class="s">Mega Rewards Pty Ltd, 3/55 Gawler Place, Adelaide, SA 5000</span></div>
     </div>
     <div class="m-ctas reveal">
       <button class="pill pill--filled" data-open="entry">Free to Enter Subscribe Now</button>
@@ -569,7 +565,7 @@
   <div class="pop-d-wrap">
     <div class="pop pop-d">
       <div class="pop-d-art">
-        <div class="art"><img data-asset="popArt" alt="DJ Vasiljevic in a shopping cart with an NBL arena and a plane" /></div>
+        <div class="art"><img data-asset="popArt" alt="DJ Vasiljevic in a shopping cart with the State Basketball Centre and a plane" /></div>
         <div class="brand">
           <div class="logos" aria-label="Mega Rewards × NBL">
             <img class="abs" data-asset="logoMega" alt="Mega Rewards" style="left:0; top:0; width:71.693px; height:40.424px; object-fit:cover;" />
@@ -597,7 +593,7 @@
               <div class="opts" role="group" aria-label="Partner offerings"><button type="button" class="opt" aria-pressed="false" data-v="Tech &amp; Services">Tech &amp; Services</button><button type="button" class="opt" aria-pressed="false" data-v="Finance  &amp; Rewards">Finance  &amp; Rewards</button><button type="button" class="opt" aria-pressed="false" data-v="Travel">Travel</button><button type="button" class="opt" aria-pressed="false" data-v="Entertainment &amp; Experience">Entertainment &amp; Experience</button><button type="button" class="opt" aria-pressed="false" data-v="Everyday Essentials">Everyday Essentials</button><button type="button" class="opt" aria-pressed="false" data-v="Shopping &amp; Lifestyle">Shopping &amp; Lifestyle</button></div>
               <span class="opts-err">Please select at least one</span>
             </div>
-            <label class="consent"><input type="checkbox" name="agree" /><span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="#" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+            <label class="consent"><input type="checkbox" name="agree" /><span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="https://megarewards.au/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
             <button class="pop-submit" type="submit">Free to subscribe</button>
           </form>
         <div class="pop-done" aria-live="polite">
@@ -612,9 +608,7 @@
   <!-- mobile -->
   <div class="pop pop-m">
     <div class="pop-m-head">
-      <div class="lay" style="left:-72.04px; top:-46.44px; width:484.066px; height:337.348px;"><img class="cover" data-asset="popM1" alt="" /></div>
-      <div class="lay" style="left:-76.87px; top:-37.3px; width:530.01px; height:335.572px;"><img data-asset="popM2" alt="" style="position:absolute; left:-0.02%; top:0; width:100%; height:100%;" /></div>
-      <div class="lay" style="left:-157.59px; top:-67px; width:593.723px; height:354.102px;"><img data-asset="popM3" alt="DJ Vasiljevic in a shopping cart with an NBL arena and a plane" style="position:absolute; left:0.01%; top:0.03%; width:99.97%; height:99.97%;" /></div>
+      <div class="lay" style="left:-153px; top:-64px; width:591px; height:352px;"><img data-asset="popMKey" alt="DJ Vasiljevic in a shopping cart with the State Basketball Centre and a plane" style="position:absolute; left:0; top:0.02%; width:99.97%; height:99.98%;" /></div>
       <div class="lay" style="left:-75.09px; top:-9.63px; width:279.22px; height:253.836px; background:linear-gradient(90deg, rgba(89,0,0,.55), rgba(89,0,0,0));"></div>
       <div class="shade"></div>
       <div class="logos" aria-label="Mega Rewards × NBL">
@@ -642,7 +636,7 @@
               <div class="opts" role="group" aria-label="Partner offerings"><button type="button" class="opt" aria-pressed="false" data-v="Tech &amp; Services">Tech &amp; Services</button><button type="button" class="opt" aria-pressed="false" data-v="Finance  &amp; Rewards">Finance  &amp; Rewards</button><button type="button" class="opt" aria-pressed="false" data-v="Travel">Travel</button><button type="button" class="opt" aria-pressed="false" data-v="Entertainment &amp; Experience">Entertainment &amp; Experience</button><button type="button" class="opt" aria-pressed="false" data-v="Everyday Essentials">Everyday Essentials</button><button type="button" class="opt" aria-pressed="false" data-v="Shopping &amp; Lifestyle">Shopping &amp; Lifestyle</button></div>
               <span class="opts-err">Please select at least one</span>
             </div>
-            <div class="bottom"><label class="consent"><input type="checkbox" name="agree" /><span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="#" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+            <div class="bottom"><label class="consent"><input type="checkbox" name="agree" /><span>*I confirm that I am over 18 years old and reside in Australia. By completing this registration form, I agree to become a free Mega Rewards subscriber and receive communication in accordance with their <a href="https://megarewards.au/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
             <button class="pop-submit" type="submit">Free to subscribe</button></div>
           </form>
       <div class="pop-done" aria-live="polite">
@@ -663,9 +657,9 @@
     <h3 id="tcs-title">Terms &amp; conditions</h3>
     <div class="tcs">
       <p><strong>Placeholder.</strong> The full terms and conditions will be supplied by Mega Rewards.</p>
-      <p><strong>Entry:</strong> Free. Register as a Mega Rewards subscriber to enter. Entries close Sunday 3 January 2027, 9:00am ACDT.</p>
-      <p><strong>Draw:</strong> Monday 4 January 2027, 10:00am ACDT, at Randomdraws.com Pty Ltd, 3/55 Gawler Place, Adelaide SA 5000. Winner notified on the day of the draw.</p>
-      <p><strong>Prize:</strong> One winner + one guest. $1,000 to spend at Foot Locker Chadstone with an exclusive 2-hour shopping experience with DJ Vasiljevic; 2 courtside seats with hospitality to South East Melbourne Phoenix vs New Zealand Breakers, Sunday 10 January 2027 at the State Basketball Centre, Wantirna South VIC; return domestic flights to Melbourne (where required) and 1 night's accommodation. Total prize value TBC.</p>
+      <p><strong>Entry:</strong> Free. Register as a Mega Rewards subscriber to enter. Entries close Sunday 3 January 2027, 11:59pm ACDT.</p>
+      <p><strong>Draw:</strong> Monday 4 January 2027, 10:00am ACDT, at Mega Rewards Pty Ltd, 3/55 Gawler Place, Adelaide, SA 5000, via www.randomdraws.com. Winner notified on the day of the draw.</p>
+      <p><strong>Prize:</strong> One winner + one guest. $1,000 to spend at Foot Locker Chadstone with an exclusive 2-hour shopping experience with DJ Vasiljevic; 2 courtside seats with hospitality to South East Melbourne Phoenix vs New Zealand Breakers, Sunday 10 January 2027 at the State Basketball Centre, Wantirna South VIC; return domestic flights to Melbourne (where required) and 1 night's accommodation. Total prize value AUD $2,995.</p>
     </div>
   </div>
 </div>
@@ -678,6 +672,7 @@
 ---------------------------------------------------------------------------- */
 const ASSETS = {
   // desktop hero (Frame 6)
+  dHeroKey: "https://www.figma.com/api/mcp/asset/ff478495-6ef2-4c76-bdff-d6a51225039f/aca5917a665b7389.png",
   dHero1:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/d56c9.png",
   dHero2:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/d0c39.png",
   dHero3:   "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/4e8ba.png",
@@ -686,7 +681,7 @@ const ASSETS = {
   dDivider: "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/ae13b.svg",
   logoMega: "https://www.figma.com/api/mcp/asset/63c4c361-06c1-472f-9d9d-d886d3b002e7/407b1.png",
   // mobile hero (Mobile — Landing 390)
-  mHero:    "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/cc336.png",
+  mHero:    "https://www.figma.com/api/mcp/asset/ef7857a3-7cfd-4566-93d5-663bd860095e/4f267cbf10a4308a.png",
   mLogoX:   "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/aeb51.svg",
   mLogoNbl: "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/d3b1d.svg",
   mDivider: "https://www.figma.com/api/mcp/asset/bf9d6145-8fc9-45ac-bf5f-893dfbe48807/278fa.svg",
@@ -696,7 +691,9 @@ const ASSETS = {
   cardArenaFill: "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/0ad79.png",
   cardArena:     "https://www.figma.com/api/mcp/asset/9f874ca2-4ac8-46ed-bafc-fea4acda3ace/17e80.png",
   // entry popup
-  popArt:    "https://www.figma.com/api/mcp/asset/f22a56a4-2172-4102-a824-03a01d14ad8b/bf7d2cd936e39b2a.png",
+  popArt:    "https://www.figma.com/api/mcp/asset/ea86b820-de36-458c-a07d-24df20c0eb7b/4f267cbf10a4308a.png",
+  popMKey:   "https://www.figma.com/api/mcp/asset/c44eabae-c2e1-4fb8-bd4c-61eb6d2e18b3/aca5917a665b7389.png",
+  cardSBC:   "https://www.figma.com/api/mcp/asset/9fbebf5b-a7d7-4154-89ac-57f673c2aa6a/aad25d7394d7b5c5.png",
   popM1:     "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/3ff480380d91491c.png",
   popM2:     "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/08d6f4479d00f350.png",
   popM3:     "https://www.figma.com/api/mcp/asset/65694f83-ba1a-4dfe-ab88-8e9f7cdfd89f/6bb9b15831a87f21.png",
@@ -834,7 +831,7 @@ document.addEventListener("keydown", e => {
 });
 
 /* ---------- entry popup ---------- */
-const DRAW_DATE = "Monday, 4th January 2027"; // shown in the popup chip and success message
+const DRAW_DATE = "Monday, 4 January 2027"; // shown in the popup chip and success message
 document.querySelectorAll(".draw-date").forEach(el => el.textContent = DRAW_DATE);
 
 // desktop popup scales down to fit shorter screens
